@@ -1,4 +1,62 @@
 {
-  "updated_at": null,
-  "articles": []
+  "updated_at": "2026-12-06",
+  "articles": [
+    {
+      "id": "pmid:43105805",
+      "pmid": "43105805",
+      "doi": "10.1016/j.esmogo.2026.100432",
+      "title": "Early-onset pancreatic cancer: evidence for a distinct tumor subtype-a systematic review and meta-analysis.",
+      "journal": "ESMO gastrointestinal oncology",
+      "publication_date": "2026 Dec",
+      "category": "pancreatic",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "priority": 6,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43105805/",
+      "doi_url": "https://doi.org/10.1016/j.esmogo.2026.100432",
+      "first_seen": "2026-12-06",
+      "review": {
+        "status": "ai_reviewed",
+        "design": "PRISMA 기반 체계적 문헌고찰 및 random-effects 메타분석",
+        "population": "39개 연구 중 25개 관찰연구 메타분석; 55세 이하 18,366명과 일반 발병군 295,317명.",
+        "regimen": "항암 중재 비교가 아닌 발병 연령별 임상·분자 특성 비교.",
+        "results": "조기발병군에서 남성 OR 1.38 (95% CI 1.20–1.58), 흡연 OR 1.52 (1.23–1.89), KRAS 변이 OR 0.54 (0.46–0.65).",
+        "limitations": "관찰연구 중심, 발병 연령 정의 및 결과 이질성, 근거 확실성 대체로 낮음~중등도.",
+        "clinical_implications": "연령별 분자 특성 차이를 연구할 근거이나 연령만으로 치료 선택을 변경할 근거는 아님.",
+        "research_idea": "국내 다기관 코호트에서 연령 정의를 표준화하고 KRAS mutation subtype 및 생존의 상호작용을 평가.",
+        "evidence_scope": "저장소에 수집된 PubMed 초록 기반. 원문 전문 및 독립적 전문가 검토 미완료."
+      },
+      "importance": 3
+    },
+    {
+      "id": "pmid:43066626",
+      "pmid": "43066626",
+      "doi": "10.1159/ocl/aebag033",
+      "title": "Treatment Patterns and Feasibility of Cisplatin Plus Gemcitabine in Older Patients Aged = 75 Years With Biliary Tract Cancer.",
+      "journal": "Oncology",
+      "publication_date": "2026 Nov 21",
+      "category": "biliary",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "priority": 6,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43066626/",
+      "doi_url": "https://doi.org/10.1159/ocl/aebag033",
+      "first_seen": "2026-12-06",
+      "review": {
+        "status": "ai_reviewed",
+        "design": "2013–2020년 단일기관 후향적 탐색 연구.",
+        "population": "75세 이상 BTC 102명 중 PS 0–1 및 적절한 장기기능으로 GC를 투여한 28명(중앙 연령 80.9세).",
+        "regimen": "Gemcitabine 1000 mg/m² + cisplatin 25 mg/m², D1/8, 3주 주기; 중앙 6주기.",
+        "results": "ORR 32.1%, DCR 71.4%, median PFS 5.3개월(95% CI 4.1–7.0), OS 10.5개월(7.6–12.0). Grade 3–4 빈혈 32.1%, 혈소판감소 21.4%. 80세 이상 초기 감량 OR 15.5 (2.1–113.4).",
+        "limitations": "선택 편향과 소규모 표본, 면역치료 도입 이전 자료. 초기 감량과 실제 누적 RDI는 동일 지표가 아님.",
+        "clinical_implications": "선별된 고령 환자의 GC 치료 가능성을 시사하나 감량이 생존에 미치는 인과효과를 입증하지 않음.",
+        "research_idea": "고령 BTC에서 frailty, GNRI, 초기 감량과 time-varying RDI, 입원 및 생존을 함께 평가.",
+        "evidence_scope": "저장소에 수집된 PubMed 초록 기반. 원문 전문 및 독립적 전문가 검토 미완료."
+      },
+      "importance": 3
+    }
+  ]
 }
