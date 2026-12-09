@@ -1,6 +1,104 @@
 {
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-09",
   "articles": [
+    {
+      "id": "pmid:43143514",
+      "pmid": "43143514",
+      "doi": "10.1245/s10434-026-20975-9",
+      "title": "Dynamic Prognosis After Resection of Perihilar Cholangiocarcinoma: Conditional Survival, Recurrence Phenotypes, and Post-recurrence Survival",
+      "journal": "Annals of Surgical Oncology",
+      "publication_date": "2026 Dec 05",
+      "category": "biliary",
+      "categories": [
+        "biliary",
+        "surgery"
+      ],
+      "importance": 4,
+      "priority": 8,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43143514/",
+      "doi_url": "https://doi.org/10.1245/s10434-026-20975-9",
+      "first_seen": "2026-12-09",
+      "review": {
+        "status": "ai_reviewed",
+        "design": "단일기관 후향 코호트, 조건부 생존 및 경쟁위험 분석",
+        "population": "1990–2025년 간문부 담관암 절제 268명; 중앙 추적 12.3년",
+        "regimen": "수술 후 조건부 예후와 재발 양상을 비교한 관찰 연구",
+        "results": "재발 178명, 사망 197명. 3년 조건부 OS 54.6%에서 수술 후 5년 생존자 기준 75.7%로 상승, 조건부 재발위험 58.9%→9.4%. 파종성 재발의 재발 후 사망 HR 2.02 (95% CI 1.32–3.10).",
+        "limitations": "단일기관, 긴 연구기간의 진료 변화 및 관찰연구 교란 가능성",
+        "clinical_implications": "생존 시점에 따라 환자 예후 상담을 개별화할 근거; 추적검사 간격을 변경할 직접 근거는 아님",
+        "research_idea": "국내 다기관 landmark 분석으로 재발 위치와 ctDNA를 통합한 동적 예후모형 검증",
+        "evidence_scope": "2026-12-05 온라인 선공개. PubMed 초록 확인, 전문 미검토. 수동 심층 검토 후보."
+      }
+    },
+    {
+      "id": "pmid:43143510",
+      "pmid": "43143510",
+      "doi": "10.1245/s10434-026-21019-y",
+      "title": "Robotic Central Pancreatectomy with Pancreatogastrostomy for Neuroendocrine Tumor: Balancing Oncologic Safety and Functional Preservation",
+      "journal": "Annals of Surgical Oncology",
+      "publication_date": "2026 Dec 05",
+      "category": "surgery",
+      "categories": [
+        "surgery",
+        "pancreatic",
+        "eus"
+      ],
+      "importance": 2,
+      "priority": 4,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43143510/",
+      "doi_url": "https://doi.org/10.1245/s10434-026-21019-y",
+      "first_seen": "2026-12-09",
+      "review": {
+        "status": "ai_reviewed",
+        "design": "로봇 중앙췌절제술 수술 동영상·단일 증례",
+        "population": "46세 여성, 경부 2.2 cm, EUS 확인 G1 pNET",
+        "regimen": "로봇 중앙췌절제 및 췌장위문합",
+        "results": "수술 240분, 출혈 20 mL, 수술 후 5일 퇴원; 최종 병리 2.1 cm pT2N0(0/6), 절제연 음성. 3개월 영상에서 재발 없고 내·외분비 부전 미관찰.",
+        "limitations": "단일 증례 및 3개월 추적에 불과; 장기 종양학적 안전성과 췌장기능 보존효과 일반화 불가",
+        "clinical_implications": "선별된 경부 pNET에서 실질 보존 수술의 기술적 사례이나 표준 절제와 효과 비교 근거는 아님",
+        "research_idea": "중앙절제 대 원위부절제의 장기 당뇨, 누공, 국소재발을 다기관 전향 레지스트리에서 비교",
+        "evidence_scope": "2026-12-05 온라인 선공개. PubMed 초록 확인, 전문·수술영상 미검토."
+      }
+    },
+    {
+      "id": "pmid:43145706",
+      "pmid": "43145706",
+      "doi": "10.12659/AJCR.954663",
+      "title": "Unexplained Pediatric Recurrent Acute Pancreatitis Associated With a Likely Pathogenic CFTR Splice-Site Variant Without Classical Cystic Fibrosis Features: A Case Report",
+      "journal": "American Journal of Case Reports",
+      "publication_date": "2026 Dec 07",
+      "category": "pancreatitis",
+      "categories": [
+        "pancreatitis",
+        "diagnostics",
+        "translational"
+      ],
+      "importance": 2,
+      "priority": 4,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43145706/",
+      "doi_url": "https://doi.org/10.12659/AJCR.954663",
+      "first_seen": "2026-12-09",
+      "review": {
+        "status": "ai_reviewed",
+        "design": "소아 반복 급성췌장염 증례 보고",
+        "population": "전형적 낭성섬유증 특징 없는 반복 급성췌장염 소아 1례",
+        "regimen": "CFTR splice-site 변이의 가능성 평가; 치료 비교 없음",
+        "results": "저자들이 likely pathogenic CFTR splice-site variant와 연관된 사례를 보고. 치료 효과나 인과관계의 정량 추정은 확인하지 못함.",
+        "limitations": "단일 증례이며 변이 기능검증과 동반 위험인자 배제 수준 미확인",
+        "clinical_implications": "원인 미상 소아 반복 췌장염에서 전형적 낭성섬유증 소견이 없어도 유전검사 고려의 필요성을 시사",
+        "research_idea": "원인 미상 반복 소아 췌장염에서 CFTR·PRSS1·SPINK1 검사 및 기능평가 진단수율 분석",
+        "evidence_scope": "2026-12-07 전자출판 및 PubMed 서지 확인. 상세 전문·증례 본문 미검토; 숫자 결과 미제시."
+      }
+    },
     {
       "id": "pmid:43105805",
       "pmid": "43105805",
