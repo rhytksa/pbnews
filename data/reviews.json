@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "articles": [
     {
       "id": "pmid:43143514",
@@ -156,5 +156,29 @@
       },
       "importance": 3
     }
-  ]
+  ],
+  "daily_runs": {
+    "pbweekly-2026-12-10": {
+      "date": "2026-12-10",
+      "status": "partial_verification",
+      "newly_verified_count": null,
+      "note": "검색 엔진에서 확인 가능한 관련 문헌은 일부 검토했으나, PubMed EDAT 최근 48시간 전체 목록과 지난 7일 누락 문헌의 완전 조회 및 기존 2MB 원본 전체와의 DOI/PMID/제목 일괄 대조가 완료되지 않아 신규 0건으로 단정하지 않음. 검증 불충분한 문헌은 추가하지 않음.",
+      "searched_categories": [
+        "pancreatic",
+        "biliary",
+        "pancreatitis",
+        "cyst",
+        "stone",
+        "biliary_disease",
+        "ercp",
+        "eus",
+        "surgery",
+        "diagnostics",
+        "translational",
+        "pharma",
+        "guidelines"
+      ],
+      "if_source": "JCR 연도/원자료 미확인, IF 미표시"
+    }
+  }
 }
