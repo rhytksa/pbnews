@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "articles": [
     {
       "id": "pmid:43143514",
@@ -31,6 +31,22 @@
         "clinical_implications": "생존 시점에 따라 환자 예후 상담을 개별화할 근거; 추적검사 간격을 변경할 직접 근거는 아님",
         "research_idea": "국내 다기관 landmark 분석으로 재발 위치와 ctDNA를 통합한 동적 예후모형 검증",
         "evidence_scope": "2026-12-05 온라인 선공개. PubMed 초록 확인, 전문 미검토. 수동 심층 검토 후보."
+      },
+      "recommendation": {
+        "score": 71,
+        "tier": "추천",
+        "components": {
+          "clinical_importance": 20,
+          "evidence_level": 15,
+          "relevance": 19,
+          "originality": 11,
+          "journal_impact": 6
+        },
+        "reason": "장기 추적 및 조건부 예후 정보가 유용하나 단일기관 후향 코호트.",
+        "impact_factor": "미확인",
+        "impact_factor_source": "JCR 연도 및 원출처 미확인",
+        "assessed_at": "2026-12-11",
+        "method": "임상 중요성 30·근거 수준 25·관련성 20·독창성 15·저널 영향력 10. 편집자 자체평가로 검증된 정량 척도 아님."
       }
     },
     {
@@ -155,6 +171,156 @@
         "evidence_scope": "저장소에 수집된 PubMed 초록 기반. 원문 전문 및 독립적 전문가 검토 미완료."
       },
       "importance": 3
+    },
+    {
+      "id": "pmid:43131086",
+      "pmid": "43131086",
+      "doi": "10.1172/JCI207067",
+      "title": "CA19-9 promotes liver metastasis in pancreatic cancer models through E-selectin-mediated endothelial adhesion.",
+      "journal": "The Journal of clinical investigation",
+      "publication_date": "2026 Dec 10",
+      "category": "pancreatic",
+      "categories": [
+        "pancreatic",
+        "translational",
+        "diagnostics"
+      ],
+      "abstract": "Pancreatic ductal adenocarcinoma (PDAC) frequently metastasizes to the liver, which drives patient mortality. CA19-9 is elevated in most PDAC tumors and is widely used as a clinical biomarker. Elevated serum levels are associated with poor outcomes. However, whether CA19-9 functionally contributes to metastatic progression has not been fully defined, in part because mice lack endogenous CA19-9 expression. Here, using syngeneic murine PDAC cells engineered to express CA19-9, we investigated its functional role in liver metastasis. In splenic injection models, CA19-9 expression markedly increased liver metastatic burden by promoting both metastatic seeding and subsequent metastatic outgrowth. In vitro, CA19-9 enhanced tumor cell adhesion to endothelial cells through interaction with E-selectin. Metastatic seeding of CA19-9-expressing cells was reduced by genetic deletion of E-selectin or antibody neutralization of either CA19-9 or E-selectin in vivo. Therapeutic targeting of CA19-9 with a neutralizing antibody markedly reduced liver metastatic burden after metastatic seeding. CA19-9 expression increased AKT signaling in PDAC cells and liver metastases, and CA19-9 levels correlated with AKT activation in human PDAC tissues. These findings show that CA19-9 promotes PDAC liver metastasis through E-selectin-dependent metastatic seeding and AKT-associated metastatic outgrowth, highlighting CA19-9 as a functional mediator of PDAC metastasis and a potential therapeutic target.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "priority": 0,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43131086/",
+      "doi_url": "https://doi.org/10.1172/JCI207067",
+      "first_seen": "2026-12-06",
+      "review": {
+        "status": "ai_reviewed",
+        "design": "동계(syngeneic) 마우스 PDAC 비장주입 간전이 모델, 유전자 결손·항체 중화 실험, 세포 부착 실험, 인체 종양조직의 연관성 평가.",
+        "population": "CA19-9 발현을 유도한 마우스 췌장암 세포·마우스 모델 및 인체 PDAC 조직. 표본 수는 확인된 PubMed 초록에 기재되지 않음.",
+        "regimen": "CA19-9/E-selectin 중화항체·E-selectin 유전자 결손에 따른 전이 억제 평가. 환자 대상 치료 임상시험 아님.",
+        "results": "CA19-9 발현 시 간전이 정착 및 성장 증가; E-selectin 결손 또는 CA19-9/E-selectin 중화 시 초기 정착 감소. 전이 정착 후 CA19-9 중화도 간전이 부담 감소. AKT 활성화와의 연관성 제시. 효과크기·95% CI·표본 수는 PubMed 초록에 미보고.",
+        "limitations": "동물·세포 중심 전임상 연구, 마우스의 내인성 CA19-9 부재, 인간 조직에서의 상관관계는 인과관계 입증 아님; 임상 효과·안전성 미확립.",
+        "clinical_implications": "CA19-9는 단순 종양표지자를 넘어 전이 매개체일 가능성. 현재 CA19-9 수치만으로 치료법을 변경하거나 항체 치료를 권장할 근거는 아님.",
+        "research_idea": "가설: CA19-9 고발현 PDAC에서 E-selectin/AKT 시그니처가 간전이 위험을 매개한다. 설계: 수술·선행항암 다기관 코호트에서 CA19-9와 종양/혈관 E-selectin·pAKT 조직분석을 수행하고 PDO/동물모델 기능검증을 병행. 대상: 병기별 PDAC 및 간전이 조직. 1차 endpoint: 2년 간전이 누적발생률; 2차: 간전이무진행생존. 차별점: 임상 바이오마커와 기능적 인과기전 연결. 한계: 황달·Lewis 항원 음성, 선택편향, 실험계 외삽 문제.",
+        "evidence_scope": "2026-12-10 J Clin Invest 온라인 선공개. PubMed 서지·초록 확인, 전문 미검토; 전임상 증거."
+      },
+      "importance": 4,
+      "recommendation": {
+        "score": 75,
+        "tier": "추천",
+        "components": {
+          "clinical_importance": 18,
+          "evidence_level": 13,
+          "relevance": 20,
+          "originality": 15,
+          "journal_impact": 9
+        },
+        "reason": "전이 기전에 CA19-9의 기능적 기여를 제시한 실험 연구. 인체 치료효능은 미검증.",
+        "impact_factor": "미확인",
+        "impact_factor_source": "JCR 연도 및 원출처 미확인",
+        "assessed_at": "2026-12-11",
+        "method": "임상 중요성 30·근거 수준 25·관련성 20·독창성 15·저널 영향력 10. 편집자 자체평가로 검증된 정량 척도 아님."
+      }
+    },
+    {
+      "id": "pmid:43129761",
+      "pmid": "43129761",
+      "doi": "10.3389/fmed.2026.1991931",
+      "title": "Efficacy and safety of immediate versus step-up endoscopic necrosectomy for walled-off pancreatic necrosis: a systematic review and meta-analysis.",
+      "journal": "Frontiers in medicine",
+      "publication_date": "2026",
+      "category": "pancreatitis",
+      "categories": [
+        "pancreatitis",
+        "eus"
+      ],
+      "abstract": "The optimal timing of direct endoscopic necrosectomy (DEN) for walled-off pancreatic necrosis (WON) remains uncertain. We conducted a systematic review and meta-analysis with Trial Sequential Analysis (TSA) to compare the efficacy and safety of immediate vs. step-up DEN in patients with symptomatic WON. PubMed, Web of Science, Scopus and the Cochrane Library were searched through 17 October 2026, with supplementary registry searches. Randomized controlled trials (RCTs) formed the primary analysis, comparative cohorts were analyzed separately. Random-effects models used restricted maximum likelihood and Hartung-Knapp inference. The primary outcome was the total number of DEN sessions under each treatment strategy. TSA and Grading of Recommendations Assessment, Development and Evaluation (GRADE) were applied to RCT evidence. Eight studies were included: five RCTs (269 patients) and three cohorts (401 patients). In RCTs, no significant difference in DEN sessions was observed (mean difference [MD] 1.41, 95% CI -0.93 to 3.75; P = 0.169; I2 = 76.4%). Excluding Saito et al. reduced heterogeneity to 0% and favored step-up treatment (MD 0.95, 95% CI 0.46 to 1.44; P = 0.008). Immediate DEN was associated with less additional percutaneous drainage (risk ratio [RR] 0.55, 95% CI 0.31 to 0.99; P = 0.048), without a significant reduction in surgery (RR 0.44, 95% CI 0.12 to 1.60; P = 0.136). No significant differences were observed in mortality, clinical success, hospital stay or adverse events. Although TSA crossed the efficacy boundary favoring step-up treatment, certainty for DEN sessions remained low because of inconsistency and imprecision in the primary analysis. Current RCT evidence does not establish superiority or equivalence of immediate and step-up DEN. DEN-session estimates are heterogeneous and sensitive to study inclusion and inference method. Immediate DEN may reduce additional percutaneous drainage, but this potential benefit requires confirmation. PROSPERO CRD420261334818.",
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "priority": 15,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43129761/",
+      "doi_url": "https://doi.org/10.3389/fmed.2026.1991931",
+      "first_seen": "2026-12-06",
+      "review": {
+        "status": "ai_reviewed",
+        "design": "체계적 고찰·메타분석 및 Trial Sequential Analysis, RCT 우선 분석; GRADE 평가.",
+        "population": "총 8개 연구(5개 RCT 269명, 3개 코호트 401명)에서 증상성 WON 환자. 분석 대상 총 670명.",
+        "regimen": "EUS 배액 후 immediate direct endoscopic necrosectomy(DEN)와 필요시 시행하는 step-up DEN 비교.",
+        "results": "RCT의 DEN 시술 횟수 평균차 MD 1.41회(95% CI -0.93~3.75, p=0.169; I²=76.4%): 유의하지 않음. 특정 연구 제외 시 MD 0.95회(0.46~1.44)로 step-up에 유리. 추가 경피배액 RR 0.55(0.31~0.99), 수술 RR 0.44(0.12~1.60); 사망·임상 성공·입원기간·AE에 유의차 없음.",
+        "limitations": "초기 분석 간 이질성이 매우 크고 저확실성 근거, 연구제외 민감성, 개별 RCT 표본 제한. 동등성 입증이 아님.",
+        "clinical_implications": "Immediate DEN을 일률적으로 권장할 근거는 부족. 괴사량·감염·환자 상태와 시술 부담을 고려한 단계적 접근 유지가 합리적.",
+        "research_idea": "가설: 괴사량이 크거나 감염이 확정된 하위군은 조기 DEN의 순이득이 크다. 설계: 다기관 무작위 층화시험. 대상: 증상성 WON 및 LAMS 배액 환자. 1차 endpoint: 90일 임상 해결까지의 시술 총횟수; 2차: 중증 AE, 추가 배액, 재입원. 차별점: CT 괴사량·감염 층화 및 환자중심 지표. 한계: 시술자 숙련도, crossover와 맹검 불가.",
+        "evidence_scope": "PubMed 원본 초록 기반, 온라인 공개 정확한 일자 미확인. 전문·원자료 미검토."
+      },
+      "importance": 4,
+      "recommendation": {
+        "score": 82,
+        "tier": "추천",
+        "components": {
+          "clinical_importance": 25,
+          "evidence_level": 21,
+          "relevance": 20,
+          "originality": 10,
+          "journal_impact": 6
+        },
+        "reason": "5개 RCT 중심 정량합성이지만 세션 수 이질성이 커 확정적 우월성 결론은 불가.",
+        "impact_factor": "미확인",
+        "impact_factor_source": "JCR 연도 및 원출처 미확인",
+        "assessed_at": "2026-12-11",
+        "method": "임상 중요성 30·근거 수준 25·관련성 20·독창성 15·저널 영향력 10. 편집자 자체평가로 검증된 정량 척도 아님."
+      }
+    },
+    {
+      "id": "pmid:43109528",
+      "pmid": "43109528",
+      "doi": "10.3349/ymj.2025.0397",
+      "title": "Exploratory Analysis from Randomized Trial Comparing M-Type Metal Stent for Side-by-Side versus Stent-in-Stent Placement for Malignant Hilar Stricture.",
+      "journal": "Yonsei medical journal",
+      "publication_date": "2026 Dec",
+      "category": "ercp",
+      "categories": [
+        "ercp",
+        "biliary"
+      ],
+      "abstract": "Endoscopic biliary drainage with metal stents is a common intervention for hilar obstructions. However, debate continues regarding the optimal technique. This study evaluates a 6-mm diameter metal stent for side-by-side (SBS) placement. A prospective randomized trial was conducted at a tertiary medical center in South Korea. Patients were randomized to SBS (6-mm M-type stent) or stent-in-stent (SIS) [10-mm large-cell D type (LCD)-type stent] groups. An exploratory analysis compared clinical outcomes between the two groups. A total of 54 patients were enrolled, with 30 in the SBS group and 24 in the SIS group. Median stent patency was longer in the SBS group [196 days; 95% confidence interval (CI), 132-259] than in the SIS group (108 days; 95% CI, 70-146), though the difference was not statistically significant (p=0.071). Reintervention was done in 14 patients (46.7%) in the SBS group and 15 patients (62.5%) in the SIS group, with comparable technical success rates (92.9% vs. 86.7%, p>0.999). In the multivariate Cox analysis, the SIS method was significantly associated with an increased risk of stent occlusion (hazard ratio 2.535; 95% CI, 1.037-6.197; p=0.041). The SBS group exhibited a longer stent patency with a significantly lower hazard of occlusion. This study was registered at ClinicalTrials.gov (NCT02659852).",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "priority": 5,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43109528/",
+      "doi_url": "https://doi.org/10.3349/ymj.2025.0397",
+      "first_seen": "2026-12-06",
+      "review": {
+        "status": "ai_reviewed",
+        "design": "국내 단일 3차기관 전향적 무작위시험의 탐색적 분석. ClinicalTrials.gov NCT02659852.",
+        "population": "악성 간문부 담도협착 54명: side-by-side(SBS) 30명, stent-in-stent(SIS) 24명.",
+        "regimen": "6-mm M-type 금속스텐트 SBS와 10-mm large-cell D-type 금속스텐트 SIS 비교.",
+        "results": "중앙 스텐트 개존기간 SBS 196일(95% CI 132~259) vs SIS 108일(70~146), p=0.071. 재시술 46.7% vs 62.5%; 기술적 성공률 92.9% vs 86.7%. 다변량 Cox에서 SIS의 폐색 위험 HR 2.535(95% CI 1.037~6.197), p=0.041.",
+        "limitations": "표본 54명, 개존기간 단순 비교는 통계적 비유의, 탐색적 다변량 분석에 따른 우연 및 교란 가능성; 기구 구경 차이와 배치 방식 효과 구별 곤란.",
+        "clinical_implications": "SBS의 개존 이점은 가설 생성 수준. 개존기간 p=0.071을 우월성 입증으로 해석하지 않아야 하며 개인 해부학과 재시술 가능성을 고려.",
+        "research_idea": "가설: 간문부 악성 협착에서 6-mm SBS가 재시술 부담을 감소시킨다. 설계: 폐색 정도·Bismuth 층화 다기관 실용 RCT. 대상: 양측 금속스텐트 필요 환자. 1차 endpoint: 6개월 recurrent biliary obstruction; 2차: 재시술 소요시간·담관염·비용. 차별점: SEMS 규격과 배치 전략 분리 설계. 한계: 기구 제조사, 숙련도, 생존기간 경쟁위험.",
+        "evidence_scope": "기존 PubMed 수집 초록 기반. 정확한 선공개 일자·원문 전문 미확인."
+      },
+      "importance": 4,
+      "recommendation": {
+        "score": 74,
+        "tier": "추천",
+        "components": {
+          "clinical_importance": 22,
+          "evidence_level": 17,
+          "relevance": 20,
+          "originality": 10,
+          "journal_impact": 5
+        },
+        "reason": "국내 무작위시험 탐색분석으로 임상 관련성이 높지만 소표본과 사후 비교 한계.",
+        "impact_factor": "미확인",
+        "impact_factor_source": "JCR 연도 및 원출처 미확인",
+        "assessed_at": "2026-12-11",
+        "method": "임상 중요성 30·근거 수준 25·관련성 20·독창성 15·저널 영향력 10. 편집자 자체평가로 검증된 정량 척도 아님."
+      }
     }
   ],
   "daily_runs": {
@@ -179,6 +345,90 @@
         "guidelines"
       ],
       "if_source": "JCR 연도/원자료 미확인, IF 미표시"
+    },
+    "pbweekly-2026-12-11": {
+      "date": "2026-12-11",
+      "status": "partial_verification",
+      "verified_new_count": 0,
+      "reviewed_existing_count": 3,
+      "weekly_review_id": "week:2026-12-11",
+      "scope": "최근 48시간 온라인 공개/색인 및 최근 7일 누락 문헌에 대한 웹 기반 탐색, 저장소 원본 797편 및 선별 리뷰 DOI/PMID/정규화 제목 비교. PubMed EDAT API 전수 조회는 미완료.",
+      "note": "검증된 중복 없는 신규 원문 0건 확인. 이는 전체 신규 논문이 0건이라는 뜻이 아님. 신규 후보의 온라인 공개일·색인일 또는 전문 검증이 불충분한 경우 추가하지 않음. 주간 리뷰는 검증된 기존 수집 자료에서 선정.",
+      "categories_checked": [
+        "pancreatic",
+        "biliary",
+        "pancreatitis",
+        "cyst",
+        "stone",
+        "biliary_disease",
+        "ercp",
+        "eus",
+        "surgery",
+        "diagnostics",
+        "translational",
+        "pharma",
+        "guidelines"
+      ],
+      "if_source": "확인된 JCR 연도/원출처 없음; IF 미확인"
     }
-  }
+  },
+  "weekly_reviews": [
+    {
+      "id": "week:2026-12-11",
+      "week_start": "2026-12-05",
+      "week_end": "2026-12-11",
+      "title": "2026년 12월 둘째 주 췌담도 주간 근거 리뷰",
+      "status": "ai_reviewed",
+      "evidence_scope": "2026-12-11 06:30 KST 기준 기존 PubMed 수집 자료와 확인 가능한 초록 중심. 전문·학회 발표 전수 검증 아님.",
+      "categories": [
+        "pancreatic",
+        "translational",
+        "pancreatitis",
+        "eus",
+        "biliary",
+        "surgery",
+        "ercp"
+      ],
+      "top_papers": [
+        {
+          "pmid": "43131086",
+          "title": "CA19-9 promotes liver metastasis in pancreatic cancer models through E-selectin-mediated endothelial adhesion.",
+          "publication_date": "2026-12-10 (온라인 선공개)",
+          "reason": "CA19-9–E-selectin 간전이 정착 기전 규명; 전임상 결과로 치료 변경 불가.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43131086/"
+        },
+        {
+          "pmid": "43143514",
+          "title": "Dynamic Prognosis After Resection of Perihilar Cholangiocarcinoma: Conditional Survival, Recurrence Phenotypes, and Post-recurrence Survival",
+          "publication_date": "2026-12-05 (온라인 선공개)",
+          "reason": "268명 단일기관 코호트에서 재발 시점·양상에 따른 조건부 생존 상담 가능성.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43143514/"
+        },
+        {
+          "pmid": "43129761",
+          "title": "Efficacy and safety of immediate versus step-up endoscopic necrosectomy for walled-off pancreatic necrosis: a systematic review and meta-analysis.",
+          "publication_date": "이번 주 기존 수집 자료(실제 온라인 날짜 미확인)",
+          "reason": "5개 RCT 메타분석: 추가 경피배액 감소 가능성 있지만 DEN 횟수·사망·AE의 확정적 우월성 없음.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43129761/"
+        },
+        {
+          "pmid": "43109528",
+          "title": "Exploratory Analysis from Randomized Trial Comparing M-Type Metal Stent for Side-by-Side versus Stent-in-Stent Placement for Malignant Hilar Stricture.",
+          "publication_date": "2026년 12월호(온라인 최초 공개일 미확인)",
+          "reason": "54명 탐색분석에서 SBS 개존기간 연장 방향, 일차 비교 p=0.071; 더 큰 RCT 필요.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43109528/"
+        }
+      ],
+      "trends": [
+        "췌장암 기초·중개: 종양표지자 CA19-9의 간전이 매개 기능 및 E-selectin/AKT 기전 제시; 인체 검증 필요.",
+        "췌장염·치료내시경: 감염성/증상성 WON에 대한 immediate DEN 대 step-up 비교에서 근거 이질성과 시술 부담의 균형이 쟁점.",
+        "담도암·수술: 간문부 담관암 절제 후 예후는 생존 시점과 재발 양상에 따라 동적으로 변함.",
+        "ERCP·담도배액: 악성 간문부 협착에서 SBS와 SIS 선택은 스텐트 구경·폐색 정도·재시술성을 함께 고려해야 함."
+      ],
+      "clinical_change": "즉시 표준 진료 변경을 뒷받침할 확정적 근거는 이번 선별 4편에서 확인되지 않음. DEN timing, hilar metal-stent technique은 환자별 판단을 유지하고 CA19-9 표적 치료는 전임상 단계로 구분.",
+      "research_gaps": "(1) WON 괴사량·감염 상태 기반 DEN 층화 RCT (2) 양측 금속스텐트 배치 방법의 다기관 pragmatic RCT와 경쟁위험 분석 (3) PDAC CA19-9/E-selectin/AKT 표적 임상-전임상 연결 검증 (4) 간문부 담도암 수술 후 재발 양상·ctDNA 기반 조건부 생존모델 외부검증.",
+      "review_basis": "분야별 대표 문헌 선별. 공개일이 확인되지 않은 논문은 주간 신규 발표로 분류하지 않고 기존 수집/해당 월호 자료임을 표시.",
+      "created_at": "2026-12-11"
+    }
+  ]
 }
