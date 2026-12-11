@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "articles": [
     {
       "id": "pmid:43143514",
@@ -321,6 +321,237 @@
         "assessed_at": "2026-12-11",
         "method": "임상 중요성 30·근거 수준 25·관련성 20·독창성 15·저널 영향력 10. 편집자 자체평가로 검증된 정량 척도 아님."
       }
+    },
+    {
+      "pmid": "43142169",
+      "doi": "10.1016/j.lanepe.2026.101940",
+      "title": "Effect of adjunctive dronabinol on quality of life in advanced pancreatic cancer: a randomized, double-blind, placebo-controlled phase III trial.",
+      "journal": "The Lancet Regional Health – Europe",
+      "publication_date": "2026 Nov 25 (online; 2027 Feb issue)",
+      "category": "pancreatic",
+      "categories": [
+        "pancreatic",
+        "pharma"
+      ],
+      "importance": 4,
+      "priority": 14,
+      "publication_types": [
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "review": {
+        "status": "ai_reviewed",
+        "design": "오스트리아·독일 11개 기관, 무작위 배정 이중눈가림 위약대조 3상 연구. 1차 평가변수는 치료 중 EORTC QLQ-C30 summary score의 standardized AUC.",
+        "population": "진행성/전이성 PDAC 1차 항암치료 환자 109명 무작위 배정, 104명 투약 시작, 1차 PRO-2 분석 70명.",
+        "regimen": "FOLFIRINOX 또는 gemcitabine/nab-paclitaxel에 경구 dronabinol 보조 투약(개별 증량) vs 위약.",
+        "results": "1차 삶의 질 sAUC 최소제곱 평균차 -4.5점(95% CI -11.4~2.4; p=0.196), 유의한 개선 없음. 2차 삶의 질 지표도 유의한 차이 없고 이상반응은 두 군 간 유사.",
+        "limitations": "109명 중 1차 분석 가능 70명으로 결측 및 선택 편향 가능성. 항암요법과 증상 부담의 이질성. 음성 결과는 동등성 입증이나 개별 증상 완화효과 부재를 의미하지 않음.",
+        "clinical_implications": "진행성 PDAC에서 보조 dronabinol을 삶의 질 향상 목적으로 일률적으로 권장할 3상 근거는 확인되지 않음; 국내 규제 및 처방 가능성과 별개로 해석.",
+        "research_idea": "가설: 특정 증상군(난치성 식욕부진/오심)에서는 전체 QOL 음성 결과와 달리 유익성 가능. 설계: 증상·악액질 정도로 층화한 다기관 위약대조 RCT. 대상: 1차 치료 PDAC 중 표준 지지요법에도 증상 지속 환자. 1차 endpoint: 8주 증상별 PRO 변화; 2차: 체중·영양상태·RDI·안전성. 차별점: 범용 QOL 대신 증상-표현형 기반 선정. 한계: 소표본 및 눈가림 유지·규제 문제.",
+        "evidence_scope": "2026-11-25 온라인 공개(2027-02 권호). 2026-12-11 자동 수집 원본을 12-12에 PubMed 초록으로 추가 검증. 자유 열람 전문 링크는 있으나 이번 분석은 초록 기반; 신규 12-12 발표 논문으로 표시하지 않음."
+      },
+      "id": "pmid:43142169",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43142169/",
+      "doi_url": "https://doi.org/10.1016/j.lanepe.2026.101940",
+      "first_seen": "2026-12-11",
+      "recommendation": {
+        "score": 82,
+        "tier": "추천",
+        "components": {
+          "clinical_importance": 23,
+          "evidence_level": 23,
+          "relevance": 20,
+          "originality": 10,
+          "journal_impact": 6
+        },
+        "reason": "다기관 위약대조 3상에서 환자중심 PRO의 음성 결과를 제시. 1차 유효성 분석 대상 축소와 지지요법 특성으로 일반화에 주의.",
+        "impact_factor": "미확인",
+        "impact_factor_source": "검증 가능한 JCR 연도/원출처 미확인",
+        "assessed_at": "2026-12-12",
+        "method": "임상 중요성 30·근거 수준 25·관련성 20·독창성 15·저널 영향력 10. 편집자 자체평가이며 검증된 외부 점수척도는 아님."
+      }
+    },
+    {
+      "pmid": "43149892",
+      "doi": "10.1245/s10434-026-21046-9",
+      "title": "Prognostic Value of Pathologic Response After Neoadjuvant Therapy in Resected Pancreatic Ductal Adenocarcinoma: A Systematic Review and Meta-analysis.",
+      "journal": "Annals of Surgical Oncology",
+      "publication_date": "2026 Dec 07 (online)",
+      "category": "pancreatic",
+      "categories": [
+        "pancreatic",
+        "surgery"
+      ],
+      "importance": 4,
+      "priority": 12,
+      "review": {
+        "status": "ai_reviewed",
+        "design": "체계적 문헌고찰과 무작위효과 메타분석; QUIPS 비뚤림 위험 평가, PROSPERO CRD420261385221.",
+        "population": "수술 전 치료 후 절제한 PDAC 후향 코호트 8개, 총 2,364명(OS 분석), 높은 병리학적 반응 503명(21.3%). DFS/RFS 분석 5개 연구.",
+        "regimen": "수술 전 항암/방사선 치료 이후 낮은 병리학적 반응(low response)과 높은 반응(high response) 비교; 특정 치료법 비교 아님.",
+        "results": "낮은 병리학적 반응에서 OS 불량 HR 2.31(95% CI 1.67–3.21; I²=61%); DFS/RFS 불량 HR 2.28(1.72–3.03; I²=15%). 특정 연구 제외 OS HR 1.88(1.52–2.33; I²=13%).",
+        "limitations": "후향 코호트만 포함, 반응 등급 정의·수술 전 치료·생존 기산 시점의 이질성 및 선택/교란 비뚤림. 독립적 예측력 및 대체평가변수 타당성은 확립되지 않음.",
+        "clinical_implications": "병리학적 반응은 절제 PDAC 예후 상담에 유용할 가능성이 있지만 반응만으로 수술 후 보조항암 변경을 결정할 수 없음.",
+        "research_idea": "가설: 잔존 생존종양 비율과 ctDNA/MRD 통합은 단독 병리반응보다 재발을 잘 예측. 설계: 다기관 전향 관찰코호트 및 외부검증. 대상: NAT 후 절제 PDAC. 1차 endpoint: 수술 후 2년 RFS C-index/보정도; 2차: OS·치료 상호작용. 차별점: 표준화된 병리평가와 혈액 MRD의 결합. 한계: 치료선택 교란과 ctDNA 검사 민감도.",
+        "evidence_scope": "2026-12-07 온라인 공개. 12-11 기존 수집 원본을 12-12에 초록 기반 심층 검토; 전문 미검토."
+      },
+      "id": "pmid:43149892",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43149892/",
+      "doi_url": "https://doi.org/10.1245/s10434-026-21046-9",
+      "first_seen": "2026-12-11",
+      "recommendation": {
+        "score": 77,
+        "tier": "추천",
+        "components": {
+          "clinical_importance": 23,
+          "evidence_level": 18,
+          "relevance": 20,
+          "originality": 10,
+          "journal_impact": 6
+        },
+        "reason": "2,364명 메타분석으로 임상적 예후 층화에 관련성 높으나 후향자료·반응정의 이질성.",
+        "impact_factor": "미확인",
+        "impact_factor_source": "검증 가능한 JCR 연도/원출처 미확인",
+        "assessed_at": "2026-12-12",
+        "method": "임상 중요성 30·근거 수준 25·관련성 20·독창성 15·저널 영향력 10. 편집자 자체평가이며 검증된 외부 점수척도는 아님."
+      }
+    },
+    {
+      "pmid": "43149864",
+      "doi": "10.1007/s00210-026-06171-2",
+      "title": "Efficacy and safety of direct farnesoid X receptor agonists in primary sclerosing cholangitis: a systematic review and meta-analysis.",
+      "journal": "Naunyn-Schmiedeberg's Archives of Pharmacology",
+      "publication_date": "2026 Dec 08 (online)",
+      "category": "biliary_disease",
+      "categories": [
+        "biliary_disease",
+        "pharma",
+        "guidelines"
+      ],
+      "importance": 4,
+      "priority": 11,
+      "review": {
+        "status": "ai_reviewed",
+        "design": "PSC 성인 대상 FXR agonist 무작위 위약대조 연구 3개 체계적 고찰·메타분석. RoB2/GRADE 및 무작위효과 합성.",
+        "population": "Obeticholic acid AESOP 1개 및 cilofexor 2개(3상 PRIMIS 포함); 환자 총수는 확인된 초록에 미기재.",
+        "regimen": "직접 FXR 작용제(obeticholic acid 또는 cilofexor) vs 위약.",
+        "results": "고용량 obeticholic acid 24주 ALP 조정 차이 -83.4 U/L(95% CI -164.3~-2.6). PRIMIS 96주 ALP 차이 -4 U/L(-28~21); 조직학적 섬유화 진행 31% vs 33%. 전체 TEAE RR 0.94(0.57–1.54; I²=89%), 중대한 AE RR 1.08(0.72–1.62), 소양증 RR 1.06(0.28–3.96).",
+        "limitations": "3개 시험에 불과, 약물·투약기간 차이와 일부 안전성 결과의 큰 이질성. ALP 단기 감소는 섬유화·이식 없는 생존 개선을 입증하지 않음.",
+        "clinical_implications": "PSC에서 FXR 작용제의 단기 생화학적 효과가 있더라도 지속적 ALP/조직학적 개선은 입증되지 않아 표준 치료로 일반화할 수 없음.",
+        "research_idea": "가설: PSC의 염증·섬유화 표현형별 FXR 반응 차이가 장기효과 부재를 설명. 설계: MR elastography·ALP·담즙산체 프로파일을 이용한 전향적 바이오마커 층화 연구. 대상: 대담관 PSC 및 소담관 PSC 별도 등록. 1차 endpoint: 96주 간경직도/ALP 복합변화; 2차: 담관염·이식 없는 생존. 차별점: 질병표현형과 대리평가변수 분리. 한계: 환자 규모 및 긴 추적 필요.",
+        "evidence_scope": "2026-12-08 온라인 공개. 기존 12-11 수집 목록에서 12-12 PubMed 원본 초록 근거 리뷰. 전문 미검토."
+      },
+      "id": "pmid:43149864",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43149864/",
+      "doi_url": "https://doi.org/10.1007/s00210-026-06171-2",
+      "first_seen": "2026-12-11",
+      "recommendation": {
+        "score": 75,
+        "tier": "추천",
+        "components": {
+          "clinical_importance": 22,
+          "evidence_level": 18,
+          "relevance": 18,
+          "originality": 11,
+          "journal_impact": 6
+        },
+        "reason": "PSC 치료의 생화학적 대리평가변수와 장기 섬유화 개선 간 불일치를 보여주는 무작위 근거 종합.",
+        "impact_factor": "미확인",
+        "impact_factor_source": "검증 가능한 JCR 연도/원출처 미확인",
+        "assessed_at": "2026-12-12",
+        "method": "임상 중요성 30·근거 수준 25·관련성 20·독창성 15·저널 영향력 10. 편집자 자체평가이며 검증된 외부 점수척도는 아님."
+      }
+    },
+    {
+      "pmid": "43163394",
+      "doi": "10.1093/jcag/gwag034",
+      "title": "Endoscopic retrograde cholangiopancreatography quality, credentialing, and facility standards: a systematic review of societal guidelines and recommendations.",
+      "journal": "Journal of the Canadian Association of Gastroenterology",
+      "publication_date": "2026 (PubMed 권호 Dec; 최초 온라인 날짜 별도 미확인)",
+      "category": "ercp",
+      "categories": [
+        "ercp",
+        "guidelines"
+      ],
+      "importance": 4,
+      "priority": 13,
+      "review": {
+        "status": "ai_reviewed",
+        "design": "2000–2026년 ERCP 관련 학회 및 보건기관 질 지표·자격·시설 지침에 대한 체계적 고찰, 정성적 권고 비교(치료효과 메타분석 아님).",
+        "population": "4개 대륙에서 발행된 지침/보고서 57개. 환자 단위 표본수 해당 없음.",
+        "regimen": "ERCP 적응증·대안, 17개 시술 질 지표, 술자 숙련도/자격·시설 표준 비교.",
+        "results": "권고된 성과기준의 범위: 적절 적응증 >90%, 삽관 성공 ≥85–90%, 1 cm 미만 총담관결석 치료 성공 ≥75–90%, 분기부 아래 스텐트 삽입 ≥80–95%, PEP ≤6–10%, ERCP 후 30일 내 계획되지 않은 병원방문 <15%. 지도하 시술 최소경험 권고 100–300건. 이는 집계된 임상 결과가 아닌 권고 임계값.",
+        "limitations": "국가별 의료체계·지침 발간연도·근거 확실성 상이. 권고값은 환자 위험도 조정 전 실적과 직접 비교 불가.",
+        "clinical_implications": "ERCP 서비스 quality dashboard와 술자 평가체계 구성의 참고자료. 위험도 조정 없이 숫자만으로 개인 술자 성과를 판정해서는 안 됨.",
+        "research_idea": "가설: 적응증 및 난이도 위험보정 성과지표는 단순 삽관률보다 합병증·재시술 예측에 유용. 설계: 다기관 ERCP 전향 레지스트리와 risk-adjusted funnel plot. 대상: 전체 성인 ERCP 사례. 1차 endpoint: 위험보정 PEP/30일 비계획 방문; 2차: 삽관률·결석 제거·자격평가 예측력. 차별점: 권고 지표의 국내 외부타당도 검증. 한계: 환자 난이도 코딩과 기관 간 추적의 차이.",
+        "evidence_scope": "2026년 12월호로 PubMed 수록, 온라인 최초 일자 미확인. 12-11 원본 수집 후 12-12 저널 초록 및 저장소 초록으로 검토. 전문 미검토."
+      },
+      "id": "pmid:43163394",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43163394/",
+      "doi_url": "https://doi.org/10.1093/jcag/gwag034",
+      "first_seen": "2026-12-11",
+      "recommendation": {
+        "score": 76,
+        "tier": "추천",
+        "components": {
+          "clinical_importance": 22,
+          "evidence_level": 17,
+          "relevance": 20,
+          "originality": 11,
+          "journal_impact": 6
+        },
+        "reason": "ERCP 질 관리·교육·시설의 실무적 관련성이 높고 57개 문서를 종합하나 기준의 근거 수준과 외적 타당성은 다양.",
+        "impact_factor": "미확인",
+        "impact_factor_source": "검증 가능한 JCR 연도/원출처 미확인",
+        "assessed_at": "2026-12-12",
+        "method": "임상 중요성 30·근거 수준 25·관련성 20·독창성 15·저널 영향력 10. 편집자 자체평가이며 검증된 외부 점수척도는 아님."
+      }
+    },
+    {
+      "pmid": "43165955",
+      "doi": "10.1016/j.ctrv.2026.103254",
+      "title": "Preoperative predictors of early recurrence following curative-intent resection for cholangiocarcinoma: a systematic review and meta-analysis.",
+      "journal": "Cancer Treatment Reviews",
+      "publication_date": "2026 Dec 04 (online)",
+      "category": "biliary",
+      "categories": [
+        "biliary",
+        "surgery",
+        "diagnostics"
+      ],
+      "importance": 4,
+      "priority": 12,
+      "review": {
+        "status": "ai_reviewed",
+        "design": "담관암 근치절제 후 조기재발의 수술 전 예측인자 체계적 고찰·메타분석. 조정/비조정 효과 별도 무작위효과 통합; PROSPERO CRD420251243818.",
+        "population": "간내·간문부·원위 담관암 후향 코호트 17개, 총 4,136명.",
+        "regimen": "수술 전 CA19-9·종양 크기·림프절 영상소견 등과 절제 후 6/12개월 내 재발 연관성 분석; 치료효과 연구 아님.",
+        "results": "12개월 내 조기재발: 연구별 정의 림프절상태 조정 OR 4.49(95% CI 2.62–7.72; 3개 코호트); 높은 수술 전 CA19-9 조정 OR 2.51(1.59–3.96; 3개), 조정 HR 1.60(1.21–2.10; 2개). 6개월 내 조기재발: 영상상 의심 LN 조정 OR 1.98(1.38–2.86); 간내담관암 다발종양 조정 OR 2.48(1.66–3.70; 2개). 근거 확실성 낮음~매우 낮음.",
+        "limitations": "모두 후향 연구, 암 위치와 재발 시점 정의·CA19-9 cut-off 차이, 교란 및 선택 편향. 표지자 상승은 담도폐쇄의 영향을 받음.",
+        "clinical_implications": "수술 전 CA19-9·림프절 등 재발위험 상담·임상시험 층화 연구에 유용하지만 이 결과만으로 수술을 배제하거나 선행항암을 결정할 수 없음.",
+        "research_idea": "가설: 담도배액 후 CA19-9 변화 및 영상 기반 LN 소견은 수술 전 조기재발 위험도를 개선. 설계: CCA 아형별 다기관 전향 코호트의 competing-risk 예측모형 외부검증. 대상: 근치절제 고려 iCCA/pCCA/dCCA. 1차 endpoint: 12개월 재발 누적발생률; 2차: 6개월 재발 및 순임상편익. 차별점: 빌리루빈 보정과 해부학적 아형 분리. 한계: 추적검사 이질성·센터별 선택 편향.",
+        "evidence_scope": "2026-12-04 온라인 공개, 12-11 자동 수집 자료를 12-12에 초록 기반 선별. 전문 미검토, 최신 48시간 신규 공개 문헌 아님."
+      },
+      "id": "pmid:43165955",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43165955/",
+      "doi_url": "https://doi.org/10.1016/j.ctrv.2026.103254",
+      "first_seen": "2026-12-11",
+      "recommendation": {
+        "score": 77,
+        "tier": "추천",
+        "components": {
+          "clinical_importance": 23,
+          "evidence_level": 17,
+          "relevance": 20,
+          "originality": 11,
+          "journal_impact": 6
+        },
+        "reason": "4,136명 메타분석으로 수술 전 조기재발 위험층화 관련성이 높지만 비무작위 연구와 낮은 근거 확실성.",
+        "impact_factor": "미확인",
+        "impact_factor_source": "검증 가능한 JCR 연도/원출처 미확인",
+        "assessed_at": "2026-12-12",
+        "method": "임상 중요성 30·근거 수준 25·관련성 20·독창성 15·저널 영향력 10. 편집자 자체평가이며 검증된 외부 점수척도는 아님."
+      }
     }
   ],
   "daily_runs": {
@@ -370,6 +601,32 @@
         "guidelines"
       ],
       "if_source": "확인된 JCR 연도/원출처 없음; IF 미확인"
+    },
+    "pbweekly-2026-12-12": {
+      "date": "2026-12-12",
+      "status": "partial_verification",
+      "verified_new_count": null,
+      "reviewed_existing_count": 5,
+      "scope": "2026-12-10~12-12 신규 공개/색인 + 2026-12-05~12-12 누락 후보의 웹 기반 검색. 2026-12-11 정기 수집이 원본 797→1068편을 누적(271편 추가)했고, 그 원본에서 5편을 초록 근거로 추가 선별함. 모든 후보의 EDAT/PubMed API 전수 조회는 미수행.",
+      "note": "2026-12-12 새로 검증된 독립 신규 문헌 수는 확정 불가. 5편은 12-11에 기존 원본으로 자동 수집된 연구이며 이번에 한국어 근거분석/평가만 추가함. 신규 0편이라고 단정하지 않음. 12-11 이후 신규 검색 범위에 대한 전수 검증 불가. 원문 전문과 공식 학회 발표 전체 검색도 미완료.",
+      "deduplication": "선별 리뷰 내 PMID/DOI 확인, 5편 모두 원본 data/articles.json에서 기존 수집 확인 후 기존 first_seen 유지. 전체 1068편과 신규 후보 전수 정규화 제목 대조는 미완료.",
+      "categories_checked": [
+        "pancreatic",
+        "biliary",
+        "pancreatitis",
+        "cyst",
+        "stone",
+        "biliary_disease",
+        "ercp",
+        "eus",
+        "surgery",
+        "diagnostics",
+        "translational",
+        "pharma",
+        "guidelines"
+      ],
+      "if_source": "JCR 연도/공식 출처 미확인; IF 미확인",
+      "publication_status": "5편 모두 PubMed 수록; 최초 온라인 날짜가 확인되지 않은 1편(ERCP 질지표 리뷰)은 12-12 신규로 간주하지 않음."
     }
   },
   "weekly_reviews": [
