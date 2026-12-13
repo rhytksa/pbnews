@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "articles": [
     {
       "id": "pmid:43143514",
@@ -703,6 +703,53 @@
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43002828/",
       "doi_url": "https://doi.org/10.1016/j.esmoop.2026.108621",
       "first_seen": "2026-12-13"
+    },
+    {
+      "id": "pmid:42692059",
+      "pmid": "42692059",
+      "doi": "10.1055/a-2921-6492",
+      "title": "Biliary stricture management: European Society of Gastrointestinal Endoscopy (ESGE) Guideline",
+      "journal": "Endoscopy",
+      "publication_date": "2026 Sep 03 (online); 2026 Nov (issue)",
+      "category": "guidelines",
+      "categories": [
+        "guidelines",
+        "ercp",
+        "eus",
+        "biliary_disease",
+        "biliary"
+      ],
+      "first_seen": "2026-12-14",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42692059/",
+      "doi_url": "https://doi.org/10.1055/a-2921-6492",
+      "importance": 5,
+      "review": {
+        "status": "ai_reviewed",
+        "design": "ESGE 다학제 근거기반 임상진료지침(practice guideline). 신규 비교 임상시험이 아니므로 연구 대상자 수, 단일 효과크기와 95% CI는 해당하지 않음.",
+        "population": "양성 담도협착(수술 후·간이식 후·만성췌장염·PSC 등) 및 원위부/간문부 악성 담도협착 환자. 원문 초록에서 총 근거 연구 수 및 대상자 수는 확인되지 않음.",
+        "regimen": "협착 병인 및 해부학적 부위에 따른 ERCP, 풍선확장, 다중 플라스틱 스텐트, FCSEMS/USEMS 및 EUS-BD·PTBD 선택.",
+        "results": "초록에 제시된 주요 권고: PSC 고도 협착은 풍선확장 단독 선호(추가 스텐트 이득 불확실·유해 사건 증가 가능); 만성췌장염 관련 협착은 FCSEMS 6–12개월 고려; 악성 원위부 폐쇄의 수술 전 배액에는 10-mm SEMS 권고; 절제 불가능 악성 간문부 Bismuth II–IV에서는 생존 가능한 비위축 간 용적 >50%, 가능하면 ≥70% 배액 권고; 악성 협착에서 ERCP 실패/불가 시 EUS-BD를 PTBD보다 우선 권고. 권고별 비교 효과크기 및 95% CI는 초록에 제시되지 않음.",
+        "limitations": "지침 권고를 일괄적으로 강한 근거의 RCT 결과로 해석할 수 없음. 각 권고의 GRADE 수준, 근거 표, 세부 조건 및 시술 역량은 전문 검토가 필요. 원문 전문 검증은 완료되지 않음.",
+        "clinical_implications": "악성 간문부 협착에서 목표 배액 간 용적과 ERCP/EUS-BD/PTBD 조합을 사전 계획하고, 실패 ERCP 후 전문기관 EUS-BD 가능성을 검토할 근거. PSC 협착에서는 불필요한 스텐트 사용을 경계. 2026-12-14 신규 발표 지침이 아니라 기존 2026-09-03 공개 지침의 후향적 보강.",
+        "research_idea": "가설: 악성 간문부 협착에서 영상 기반 viable liver volume ≥70% 배액 계획은 실제 담도염과 재시술을 줄인다. 설계: 전향적 다기관 목표배액 프로토콜 코호트와 과거 표준진료 비교, 가능하면 단계적 클러스터 무작위 도입. 대상: 절제 불가능 Bismuth II–IV 악성 간문부 협착. 일차 endpoint: 90일 담도염/비계획 재시술 복합결과; 이차: bilirubin 정상화, chemotherapy 시작까지 시간, PRO, AE. 차별점: 실제 배액 용적·위축 간 구분·시술경로와 환자 수준 결과를 연결. 한계: 술자 숙련도, 해부학적 교란, 경쟁위험 및 기관별 EUS-BD 접근성.",
+        "evidence_scope": "PubMed 지침 초록·서지 확인, 2026-09-03 최초 온라인 공개/2026-11호. 전문의 전체 근거표는 미검토. 12-14 후향 추천 보강이며 최근 48시간 신규 문헌이 아님."
+      },
+      "recommendation": {
+        "score": 91,
+        "tier": "필독",
+        "components": {
+          "clinical_importance": 30,
+          "evidence_level": 23,
+          "relevance": 20,
+          "originality": 10,
+          "journal_impact": 8
+        },
+        "reason": "담도협착의 ERCP·EUS-BD·PTBD 선택과 실제 배액 용적 목표에 직접 연결되는 새 학회 지침(30/30·20/20); 다학제 공식 지침으로 근거 수준은 높으나 개별 권고의 근거 강도 검증 전(23/25); 배액전략 제시(10/15), 내시경 전문학술지 평가(8/10). 최초 공개 9월로 오늘 신규 아님.",
+        "impact_factor": "미확인",
+        "impact_factor_source": "JCR 공식 연도/원자료 미확인",
+        "assessed_at": "2026-12-14",
+        "method": "임상 중요성 30·근거 수준 25·관련성 20·독창성 15·저널 영향력 10. 자체 평가(공인 척도 아님)."
+      }
     }
   ],
   "daily_runs": {
@@ -809,6 +856,36 @@
         "42843802",
         "43002828"
       ]
+    },
+    "pbweekly-2026-12-14": {
+      "date": "2026-12-14",
+      "status": "partial_verification",
+      "verified_new_count": null,
+      "reviewed_existing_count": 0,
+      "retrospective_curation_count": 1,
+      "scope": "2026-12-12~14 최근 48시간 신규 공개·색인 후보 및 2026-12-07~14 누락 후보의 웹 기반 분야별 검색. 기존 data/articles.json 1,068편과 data/reviews.json 16편에 대해 선별 추가 문헌 PMID·DOI·정규화 제목 중복 대조. PubMed EDAT 전체 검색 결과 전수 조회 미수행.",
+      "note": "전 분야 최근 48시간 신규 논문 건수는 확정 불가. 검색 결과에서 당일 신규로 입증된 독립 논문을 확인하지 못했으나 신규 0건으로 단정하지 않음. 2026-09-03 온라인 공개 ESGE 담도협착 지침 1편을 기존 누락 고가치 근거로 후향 보강. 최근 7일 신규 출판물로 오분류하지 않음. 전문과 학회 초록 전수검토 미완료.",
+      "deduplication": "추가 1편의 PMID 42692059, DOI 10.1055/a-2921-6492, 정규화 제목을 원본 1,068편 및 기존 선별 16편과 비교해 불일치 확인. 웹 검색으로 발견한 모든 잠재 후보에 대한 전수 DOI/PMID 대조는 미완료.",
+      "categories_checked": [
+        "pancreatic",
+        "biliary",
+        "pancreatitis",
+        "cyst",
+        "stone",
+        "biliary_disease",
+        "ercp",
+        "eus",
+        "surgery",
+        "diagnostics",
+        "translational",
+        "pharma",
+        "guidelines"
+      ],
+      "if_source": "JCR 연도/공식 IF 원자료 미확인; IF 미확인",
+      "papers_added": [
+        "42692059"
+      ],
+      "publication_status": "정식 지침 / PubMed 초록 확인. 발행 2026-09-03, 학술지 2026-11호. 2026-12-14 신규가 아님."
     }
   },
   "weekly_reviews": [
