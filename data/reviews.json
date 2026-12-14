@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "articles": [
     {
       "id": "pmid:43143514",
@@ -886,6 +886,50 @@
         "42692059"
       ],
       "publication_status": "정식 지침 / PubMed 초록 확인. 발행 2026-09-03, 학술지 2026-11호. 2026-12-14 신규가 아님."
+    },
+    "pbweekly-2026-12-15": {
+      "date": "2026-12-15",
+      "status": "partial_verification",
+      "verified_new_count": null,
+      "reviewed_existing_count": 0,
+      "retrospective_curation_count": 0,
+      "scope": "2026-12-13~15 최근 48시간 후보 및 2026-12-08~15 누락 후보. PubMed 웹검색과 분야별 학술 검색, 중요 저널 웹 색인 탐색. 2026-12-11 이후 원본 자동수집 미갱신; 기존 선별 17편 및 자동수집 1,068편의 기준 목록 확인. PubMed EDAT/API 전체 후보 전수 수집 및 전체 DOI/PMID/제목 대조는 수행하지 못함.",
+      "note": "웹에서 2026-12-15 권호 날짜의 췌담도 논문 여러 편(예: PMID 43137472, 43063700)을 확인했지만 최초 온라인 게시일 또는 최초 PubMed 색인일이 최근 48시간임을 확정할 수 없어 신규 논문으로 단정하지 않음. 독립적으로 신규 공개·색인임이 입증된 논문 없음(전 분야 신규 0건으로 단정하지 않음). 확인되지 않은 대상자 수, HR/OR 및 CI 미생성. 학회 발표 공식 초록/전문과 선별 저널 전수검증 미완료.",
+      "deduplication": "새 추천·리뷰 논문 0편: 중복 추가 없음. 기존 17편 선별 자료 및 기존 자동 수집 1,068편 구조 확인. 후보군과 기존 1,068편의 DOI/PMID/정규화 제목 전수 대조는 미실시.",
+      "categories_checked": [
+        "pancreatic",
+        "biliary",
+        "pancreatitis",
+        "cyst",
+        "stone",
+        "biliary_disease",
+        "ercp",
+        "eus",
+        "surgery",
+        "diagnostics",
+        "translational",
+        "pharma",
+        "guidelines"
+      ],
+      "if_source": "JCR 연도 및 공식 IF 원자료 미검증; IF 미확인",
+      "papers_added": [],
+      "candidate_publication_date_not_equivalent_to_new_indexing": [
+        {
+          "pmid": "43137472",
+          "title": "Tumor-Targeted DKK1 Inhibition Sensitizes Pancreatic Cancer to Ferroptosis via the JAK2/STAT3/NCOA4 Axis",
+          "issue_date": "2026-12-15",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43137472/",
+          "reason": "2026-12-15 학술지 권호 표기 확인, 최초 온라인 공개/색인 최근 48시간 여부 미확인"
+        },
+        {
+          "pmid": "43063700",
+          "title": "ALKBH5-mediated m6A demethylation of WWP1 mRNA drives ferroptosis in acute pancreatitis via MAPK14 stabilization",
+          "issue_date": "2026-12-15",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43063700/",
+          "reason": "권호 날짜만 확인; 신규 공개/색인 미확인"
+        }
+      ],
+      "publication_status": "오늘 검증된 48시간 신규 공개/색인 논문은 확인되지 않음(검증 범위 제한). 기존 추천 누적 보존. 금요일 주간 수집/리뷰 유지."
     }
   },
   "weekly_reviews": [
