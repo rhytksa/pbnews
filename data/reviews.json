@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "articles": [
     {
       "id": "pmid:43143514",
@@ -930,6 +930,52 @@
         }
       ],
       "publication_status": "오늘 검증된 48시간 신규 공개/색인 논문은 확인되지 않음(검증 범위 제한). 기존 추천 누적 보존. 금요일 주간 수집/리뷰 유지."
+    },
+    "pbweekly-2026-12-16": {
+      "date": "2026-12-16",
+      "status": "partial_verification",
+      "verified_new_count": null,
+      "reviewed_existing_count": 0,
+      "retrospective_curation_count": 0,
+      "scope": "한국시간 2026-12-16 06:30 기준 최근 48시간(12-14~16) 및 최근 7일(12-09~16) 췌담도 분야 웹/PubMed 서지 검색. 저장소 원본 data/articles.json 1,068편과 선별 리뷰 17편 확인. 전체 EDAT 검색 API의 기간별 모든 PMID 확보 및 1,068편 DOI/PMID/제목 전수 대조 미완료.",
+      "note": "검색에서 확인된 췌담도 관련 후보의 2026-12월 권호일이 실제 신규 온라인 공개/색인일과 다른 사례가 다수 확인됨. 최근 48시간 신규 공개/색인이 확정된 독립 논문은 이 제한적 검색에서 확인되지 않았으나 전체 신규 0편을 뜻하지 않음. 검증되지 않은 문헌/효과크기/CI는 기록하지 않음. 전문 및 공식 학회 발표 전체 검토 미완료.",
+      "deduplication": "금일 추가 논문 0편이므로 중복 항목을 생성하지 않음. 후보 DOI/PMID/정규화 제목의 기존 자동수집 전체 대조 미실시. 누적 추천 17편 유지.",
+      "categories_checked": [
+        "pancreatic",
+        "biliary",
+        "pancreatitis",
+        "cyst",
+        "stone",
+        "biliary_disease",
+        "ercp",
+        "eus",
+        "surgery",
+        "diagnostics",
+        "translational",
+        "pharma",
+        "guidelines"
+      ],
+      "if_source": "공식 연도별 JCR 원출처 미검증; IF 미확인",
+      "papers_added": [],
+      "publication_date_cautions": [
+        {
+          "pmid": "42810340",
+          "title": "Spatial evolution of a cachexia-promoting microenvironment in pancreatic cancer",
+          "issue_date": "2026-12-10",
+          "online_date": "2026-09-29",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/42810340/",
+          "reason": "12월호지만 실제 최초 온라인 공개는 9월"
+        },
+        {
+          "pmid": "42349763",
+          "title": "A multicenter randomized controlled trial comparing 10-mm versus 14-mm metallic stents for distal biliary obstruction caused by unresectable pancreatic carcinoma.",
+          "issue_date": "2026-12",
+          "online_date": "2026-06-25",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/42349763/",
+          "reason": "12월호지만 온라인 선공개 6월"
+        }
+      ],
+      "publication_status": "최근 48시간 신규 공개/색인을 독립 검증한 논문 없음(전수조사 아님). 기존 주간 리뷰·추천 누적·전자잉크 기능 유지."
     }
   },
   "weekly_reviews": [
