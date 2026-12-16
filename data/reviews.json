@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "articles": [
     {
       "id": "pmid:43143514",
@@ -976,6 +976,50 @@
         }
       ],
       "publication_status": "최근 48시간 신규 공개/색인을 독립 검증한 논문 없음(전수조사 아님). 기존 주간 리뷰·추천 누적·전자잉크 기능 유지."
+    },
+    "pbweekly-2026-12-17": {
+      "date": "2026-12-17",
+      "status": "partial_verification",
+      "verified_new_count": null,
+      "reviewed_existing_count": 0,
+      "retrospective_curation_count": 0,
+      "scope": "한국시간 2026-12-17 06:30 기준 최근 48시간(12-15~17) 및 지난 7일(12-10~17) 췌담도 분야별 PubMed 공개 웹 검색 및 서지 후보 확인. 기존 data/reviews.json 17편 선별 목록, 2026-12-16까지의 실행 기록과 자동 수집 자료 파일 존재 확인. PubMed EDAT 전체 검색, 공식 학회 발표 전수검증, 원문 전문 검토 및 2.68MB 전체 자동 수집 자료와 후보들의 DOI/PMID/정규화 제목 전수 대조는 수행하지 못함.",
+      "note": "2026년 12월호·12월 31일 권호에 보이는 논문도 실제 온라인 공개 시점이 이전일 수 있어 오늘 신규로 간주하지 않음. 제한된 검색으로 12월 15~17일 최초 온라인 공개 또는 최초 색인된 독립 논문을 확정하지 못함. 신규 논문 0건이라고 단정할 근거도 없음. 확인되지 않은 대상자 수, 효과크기, CI 및 IF는 생성하지 않음.",
+      "deduplication": "선별 기존 17편 및 최근 실행 기록 확인. 이번 실행에서 검증된 신규 논문을 추가하지 않아 중복 항목 없음. 기존 자동수집 전체와 잠재 후보의 중복 전수검증은 미완료.",
+      "categories_checked": [
+        "pancreatic",
+        "biliary",
+        "pancreatitis",
+        "cyst",
+        "stone",
+        "biliary_disease",
+        "ercp",
+        "eus",
+        "surgery",
+        "diagnostics",
+        "translational",
+        "pharma",
+        "guidelines"
+      ],
+      "if_source": "연도 및 공식 JCR 출처 검증 불가: IF 미확인",
+      "papers_added": [],
+      "publication_date_cautions": [
+        {
+          "pmid": "43163679",
+          "title": "Microbubble-assisted sonoporation enhances gemcitabine delivery and mitigates hypoxia in pancreatic cancer monitored by real-time photoacoustic imaging.",
+          "online_date": "2026-12-09",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43163679/",
+          "reason": "검색엔진 최근 색인 표기와 달리 PubMed 논문 온라인 발표일은 12월 9일. 최근 48시간 최초 발표로 분류할 수 없음."
+        },
+        {
+          "pmid": "43165240",
+          "title": "AHNAK Coordinates R-Loop Homeostasis and Lipid Metabolic Reprogramming to Promote Pancreatic Ductal Adenocarcinoma Progression.",
+          "issue_date": "2026-12-31",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43165240/",
+          "reason": "권호일이 미래 날짜이고 최초 온라인 공개/색인일 미검증; 오늘 신규로 분류하지 않음."
+        }
+      ],
+      "publication_status": "오늘 검색으로 신규 공개 또는 신규 색인을 입증한 논문 없음(전수조사 아님); 추천 누적 17편, 전자잉크 및 기존 UI 유지. 금요일 정규 자동수집 유지."
     }
   },
   "weekly_reviews": [
