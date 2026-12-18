@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-19",
   "articles": [
     {
       "id": "pmid:43143514",
@@ -1020,6 +1020,60 @@
         }
       ],
       "publication_status": "오늘 검색으로 신규 공개 또는 신규 색인을 입증한 논문 없음(전수조사 아님); 추천 누적 17편, 전자잉크 및 기존 UI 유지. 금요일 정규 자동수집 유지."
+    },
+    "pbweekly-2026-12-19": {
+      "date": "2026-12-19",
+      "status": "partial_verification",
+      "verified_new_count": null,
+      "reviewed_existing_count": 0,
+      "retrospective_curation_count": 0,
+      "scope": "2026-12-19 06:30 KST 기준 최근 48시간(12-17~19) 및 최근 7일(12-12~19) 췌담도 관련 PubMed 공개 검색 및 기존 data/reviews.json 17편 검토. 2026-12-18 정규 자동 수집 커밋 및 별도 data/articles.json 존재 확인. 전수 EDAT 수집, 전체 자동수집 DOI/PMID/정규화 제목 대조, 전문/공식 학회 발표 전수 검토는 미완료.",
+      "note": "12월 17일 권호일로 검색되는 논문 중 실제 최초 온라인 공개일이 9~11월인 항목이 확인되어 48시간 신규로 오분류하지 않음. 제한적 검색에서 12월 17~19일 신규 온라인 공개 또는 최초 색인을 확정할 독립 논문을 확인하지 못했으나 신규 논문이 0편임을 의미하지 않음. 검증되지 않은 수치, CI, JCR IF를 생성하지 않음.",
+      "deduplication": "선별 리뷰 기존 17편과 본 실행 ID 부재 확인. 이번 실행 신규 추가 논문 없음. 자동 수집 전체 자료의 PMID/DOI/제목 전수 중복검사는 미완료.",
+      "categories_checked": [
+        "pancreatic",
+        "biliary",
+        "pancreatitis",
+        "cyst",
+        "stone",
+        "biliary_disease",
+        "ercp",
+        "eus",
+        "surgery",
+        "diagnostics",
+        "translational",
+        "pharma",
+        "guidelines"
+      ],
+      "if_source": "공식 JCR 해당 연도 및 원출처 미검증: IF 미확인",
+      "papers_added": [],
+      "publication_date_cautions": [
+        {
+          "pmid": "43151732",
+          "title": "KIR3DL3 silencing relieves B7H7-mediated suppression and enhances CAR-T cell therapy in pancreatic cancer.",
+          "issue_date": "2026-12-17",
+          "online_date": "2026-11-18",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43151732/",
+          "reason": "12월 17일 권호일이나 온라인 공개는 11월 18일"
+        },
+        {
+          "pmid": "43036814",
+          "title": "An asymmetric split-costimulatory MSLN.BBz/NKG2D.28 dual CAR-T design enhances activity against antigenically heterogeneous pancreatic cancer.",
+          "issue_date": "2026-12-17",
+          "online_date": "2026-09-23",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43036814/",
+          "reason": "12월 17일 권호일이나 온라인 공개는 9월 23일"
+        },
+        {
+          "pmid": "43135713",
+          "title": "Costimulatory architecture shapes dual CAR-T cell activity in pancreatic cancer.",
+          "issue_date": "2026-12-17",
+          "online_date": "2026-11-24",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43135713/",
+          "reason": "온라인 공개는 11월 24일; 코멘터리 성격으로 신규 원저 아님"
+        }
+      ],
+      "publication_status": "제한된 검색에서 최근 48시간 신규 공개·색인 확인 논문 없음(전수조사 아님). 기존 선별 리뷰 17편, 추천 누적, 주간 리뷰, UI, 필터 및 전자잉크 모드 변경 없음."
     }
   },
   "weekly_reviews": [
