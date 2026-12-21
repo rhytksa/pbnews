@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-22",
   "articles": [
     {
       "id": "pmid:43143514",
@@ -750,6 +750,39 @@
         "assessed_at": "2026-12-14",
         "method": "임상 중요성 30·근거 수준 25·관련성 20·독창성 15·저널 영향력 10. 자체 평가(공인 척도 아님)."
       }
+    },
+    {
+      "id": "pmid:43214272",
+      "pmid": "43214272",
+      "doi": "10.5662/wjm.129823",
+      "title": "Artificial intelligence and prediagnostic computed tomography body composition in pancreatic cancer: An unresolved early-warning interval.",
+      "journal": "World Journal of Methodology",
+      "publication_date": "2026-12-20 (온라인 공개)",
+      "category": "diagnostics",
+      "categories": [
+        "diagnostics",
+        "pancreatic"
+      ],
+      "importance": 3,
+      "priority": 6,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43214272/",
+      "doi_url": "https://doi.org/10.5662/wjm.129823",
+      "first_seen": "2026-12-22",
+      "review": {
+        "status": "ai_reviewed",
+        "design": "2026-09-30까지 발표된 췌장암 진단 전 연속 CT의 근육·지방 체성분 변화 관련 기존 연구를 비판적으로 검토한 문헌 리뷰. 전향적 진단정확도 연구가 아님.",
+        "population": "인용 연구 중 가장 큰 개인 내 변화 분석에서 췌장암 581명 중 464명(79.9%)의 CT가 진단 시점 영상. 두 보고에서 총 1,690 증례를 공유했다고 기술; 독립 연구대상자 합산으로 해석 불가.",
+        "regimen": "복부 CT 체성분 변화 궤적을 췌장암 조기경고 지표로 사용할 수 있는지 검토. 중재 치료나 AI 알고리즘의 전향적 검증은 시행하지 않음.",
+        "results": "진단 전 체성분 변화 가능성은 후향적으로 관찰됨. 췌장암 의심 없이 다른 이유로 CT를 받은 환자에서 해당 궤적을 실제 진료 중 활용하여 조기진단 또는 임상결과 개선을 입증한 연구는 없다고 결론. 해당 리뷰 자체의 진단 민감도·특이도·효과크기·95% CI는 보고되지 않음.",
+        "limitations": "원자료가 대부분 진단 환자 중심 후향 재구성으로 선택편향 및 시간 누출 위험; 반복 CT 가용률·위양성 추가검사·전향적 임상 유효성 불확실. 초록 검토 기반.",
+        "clinical_implications": "CT 근감소·지방감소의 시간적 변화는 탐색적 조기경고 신호이나 단독으로 PDAC 선별검사를 권고할 근거가 없음. 실제 진단 전 검사에서 추가 발견율·위양성 부담 평가가 우선.",
+        "research_idea": "가설: 기존 복부 CT 간 체성분 변화량을 췌장 형태학적 변화 및 신규 당뇨 정보와 통합하면 조기 PDAC 발견율이 개선된다. 설계: 일반 진료 연속 CT의 후향 개발/시간분리 외부검증 후 전향적 pragmatic 진단 연구. 대상: 비췌장 질환으로 CT를 2회 이상 시행한 성인. 1차 endpoint: 12개월 내 확인된 PDAC의 추가 조기진단율; 2차: 위양성 검사율, PPV, 진단기 병기, 의료비. 차별점: 일반 환자군에서 실행 가능한 연속 CT 알림 검증. 한계: 드문 사건, 검사 간격 불균일, 촬영 프로토콜 차이 및 과잉검사.",
+        "evidence_scope": "PubMed 서지 및 공개 초록 확인(2026-12-20 온라인 공개); 전문 미검토, 학회 발표 아님. 원문: https://pubmed.ncbi.nlm.nih.gov/43214272/."
+      }
     }
   ],
   "daily_runs": {
@@ -1120,6 +1153,65 @@
         }
       ],
       "publication_status": "12월 20일 제한적 검색상 신규 공개·색인 확정 논문 없음(전수검증 미완료). 기존 추천·주간 리뷰·연구 아이디어·UI·전자잉크 모드·데이터 보존."
+    },
+    "pbweekly-2026-12-22": {
+      "date": "2026-12-22",
+      "status": "partial_verification",
+      "verified_new_count": 1,
+      "reviewed_existing_count": 0,
+      "retrospective_curation_count": 0,
+      "scope": "2026-12-22 06:30 KST 기준 최근 48시간(12-20~22) 및 지난 7일(12-15~22) 췌담도 전 분야 공개 웹/PubMed 후보 검색. data/articles.json 1,339편과 data/reviews.json 선별 17편을 각각 확인하고 신규 후보 PMID/DOI/정규화 제목 중복 검사. 전수 EDAT/API 검색·전체 공식 학회 초록/전문 검증은 미완료.",
+      "note": "2026-12-20 온라인 공개가 명시된 췌장암 CT 체성분 관련 비판적 문헌 리뷰 1편을 선별 수록. 기존 수집 원본에 있는 2026-12-22호 iScience 논문은 실제 온라인 공개가 12월 초여서 신규로 중복 수록하지 않음. 다른 분야에서 신규 논문 0편이라고 결론 내릴 만한 전수 검색을 수행하지 못함. 신규 등록 논문은 최초 공개일과 온라인 출처 확인; 실제 최초 PubMed 색인 시각은 미검증.",
+      "deduplication": "전체 자동 수집 원본 1,339편의 PMID 및 선별 후보 PMID 대조, 기존 선별 17편과 DOI/제목 비교. 추가 리뷰 1편은 원본/선별 목록에 없음을 확인. 후보별 DOI/PMID/정규화 제목 검사; 전체 1,339편 상호 간 중복 전수 재검사는 미수행.",
+      "categories_checked": [
+        "pancreatic",
+        "biliary",
+        "pancreatitis",
+        "cyst",
+        "stone",
+        "biliary_disease",
+        "ercp",
+        "eus",
+        "surgery",
+        "diagnostics",
+        "translational",
+        "pharma",
+        "guidelines"
+      ],
+      "if_source": "공식 연도별 JCR 출처 미검증: IF 미확인",
+      "papers_added": [
+        {
+          "pmid": "43214272",
+          "doi": "10.5662/wjm.129823",
+          "title": "Artificial intelligence and prediagnostic computed tomography body composition in pancreatic cancer: An unresolved early-warning interval.",
+          "publication_date": "2026-12-20",
+          "evidence_scope": "PubMed 초록, 전문 미검토",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43214272/"
+        }
+      ],
+      "candidate_exclusions": [
+        {
+          "pmid": "43169026",
+          "doi": "10.1016/j.isci.2026.118383",
+          "reason": "기존 data/articles.json에 이미 존재. 2026-12-22는 eCollection일, 논문 자체는 2026-12-02 공개로 48시간 신규 아님."
+        },
+        {
+          "pmid": "43168767",
+          "doi": "10.1016/j.isci.2026.118367",
+          "reason": "기존 자동수집에 존재; 12월 22일 권호만으로 신규 온라인 발표 판단 불가."
+        },
+        {
+          "pmid": "43169344",
+          "doi": "10.1016/j.isci.2026.118418",
+          "reason": "기존 자동수집에 존재; PubMed 기록상 article date 2026-12-03, eCollection 2026-12-22."
+        },
+        {
+          "pmid": "43212033",
+          "doi": "10.1002/cnr2.70808",
+          "reason": "2026년 12월호로 표기되지만 실제 최초 온라인 공개일·색인일 미확인; 48시간 신규로 단정하지 않음."
+        }
+      ],
+      "publication_status": "한정 검증상 2026-12-20 온라인 발표 리뷰 1편 반영, 나머지 신규 공개/색인 논문은 불확실. 기존 누적 추천 17편, 주간 리뷰, UI 및 전자잉크 모드 보존."
     }
   },
   "weekly_reviews": [
