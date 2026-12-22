@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "articles": [
     {
       "id": "pmid:43143514",
@@ -783,6 +783,101 @@
         "research_idea": "가설: 기존 복부 CT 간 체성분 변화량을 췌장 형태학적 변화 및 신규 당뇨 정보와 통합하면 조기 PDAC 발견율이 개선된다. 설계: 일반 진료 연속 CT의 후향 개발/시간분리 외부검증 후 전향적 pragmatic 진단 연구. 대상: 비췌장 질환으로 CT를 2회 이상 시행한 성인. 1차 endpoint: 12개월 내 확인된 PDAC의 추가 조기진단율; 2차: 위양성 검사율, PPV, 진단기 병기, 의료비. 차별점: 일반 환자군에서 실행 가능한 연속 CT 알림 검증. 한계: 드문 사건, 검사 간격 불균일, 촬영 프로토콜 차이 및 과잉검사.",
         "evidence_scope": "PubMed 서지 및 공개 초록 확인(2026-12-20 온라인 공개); 전문 미검토, 학회 발표 아님. 원문: https://pubmed.ncbi.nlm.nih.gov/43214272/."
       }
+    },
+    {
+      "id": "pmid:42970668",
+      "pmid": "42970668",
+      "doi": "10.1200/JCO-26-01393",
+      "title": "Immunochemotherapy for Borderline Resectable or Locally Advanced Pancreatic Cancer: A Randomized Controlled Trial.",
+      "journal": "Journal of Clinical Oncology",
+      "publication_date": "2026-11-02 (article date); 2026-12-20 (print issue)",
+      "category": "pancreatic",
+      "categories": [
+        "pancreatic",
+        "pharma",
+        "surgery"
+      ],
+      "first_seen": "2026-12-23",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42970668/",
+      "doi_url": "https://doi.org/10.1200/JCO-26-01393",
+      "publication_types": [
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase II"
+      ],
+      "importance": 5,
+      "review": {
+        "status": "ai_reviewed",
+        "design": "공개표지 1:1 무작위배정 제2상 시험; primary endpoint ITT event-free survival (EFS).",
+        "population": "BRPC 또는 LAPC 총 392명(각 군 196명); 중앙 추적기간 39.6개월.",
+        "regimen": "modified FOLFIRINOX + PD-1 항체 toripalimab vs modified FOLFIRINOX 단독.",
+        "results": "중앙 EFS 11.1 vs 9.6개월, HR 0.74 (95% CI 0.60–0.92), p=0.007. 중앙 OS 20.6 vs 17.1개월, HR 0.81 (95% CI 0.63–1.03; 통계적 유의성 입증되지 않음). ORR 30.1% (59/196) vs 18.9% (37/196), 절제율 42.3% (83/196) vs 43.9% (86/196). Grade ≥3 AE 47.9% (93/194) vs 49.2% (96/195). BRPC 하위군은 EFS/OS 개선 방향, LAPC에서는 불확실.",
+        "limitations": "공개표지 제2상; OS의 신뢰구간에 1 포함, BRPC/LAPC 하위군 해석 주의, 생존 우월성 확증 및 일반화에 제3상 검증 필요.",
+        "clinical_implications": "BRPC/LAPC 환자에 mFOLFIRINOX+toripalimab 병합의 EFS 개선 신호이나 OS 확증 전에는 표준치료로 일반화하지 않음.",
+        "research_idea": "가설: BRPC에서 baseline ctDNA와 면역 미세환경 지표가 PD-1 병합에 의한 EFS 개선군을 식별한다. 설계: BRPC/LAPC 층화 제3상 다기관 RCT에 전향적 ctDNA·조직 바이오마커 분석을 내장. 대상: mFOLFIRINOX 적합 BRPC/LAPC 환자. 1차 endpoint: OS; 2차: EFS·R0 절제율·QoL·면역관련 AE 및 biomarker×치료 상호작용. 차별점: 절제가능성별 표적군 분리와 MRD 동적 층화. 한계: 면역표지자 비표준화, 큰 표본수, 면역치료 접근성.",
+        "evidence_scope": "PubMed 게재 초록 확인; 전문 미검토. 2026-11-02 article date로 최근 48시간 신규 문헌이 아님. 2026-12-20은 인쇄판 발행일."
+      },
+      "recommendation": {
+        "score": 88,
+        "tier": "필독",
+        "components": {
+          "clinical_importance": 28,
+          "evidence_level": 22,
+          "relevance": 20,
+          "originality": 12,
+          "journal_impact": 6
+        },
+        "reason": "392명 무작위 2상에서 유의한 EFS 개선, 임상 직접성 및 면역항암 확장 가능성이 크나 OS 비유의·제2상·공개표지 한계를 반영.",
+        "impact_factor": "미확인",
+        "impact_factor_source": "검증 가능한 JCR 연도/공식 원출처 없음",
+        "assessed_at": "2026-12-23",
+        "method": "임상 중요성 30·근거 수준 25·관련성 20·독창성 15·저널 영향력 10. 자체 평가."
+      }
+    },
+    {
+      "id": "doi:10.1200/OA-26-00028",
+      "pmid": "",
+      "doi": "10.1200/OA-26-00028",
+      "title": "Randomized Trial of Neoadjuvant Aglatimagene Besadenovec (CAN-2409) Plus Prodrug in Combination With Standard of Care for Borderline Resectable Pancreatic Adenocarcinoma",
+      "journal": "JCO Oncology Advances",
+      "publication_date": "2026-12-03 (online)",
+      "category": "pancreatic",
+      "categories": [
+        "pancreatic",
+        "pharma",
+        "translational",
+        "eus"
+      ],
+      "first_seen": "2026-12-23",
+      "pubmed_url": "https://ascopubs.org/doi/full/10.1200/OA-26-00028",
+      "doi_url": "https://doi.org/10.1200/OA-26-00028",
+      "importance": 4,
+      "review": {
+        "status": "ai_reviewed",
+        "design": "다기관 공개표지 무작위 제2a상, 탐색적·기술적 효능 분석. 54명 계획했으나 등록 중단 후 13명 분석. 정식 OS 군간 가설검정 계획 없음.",
+        "population": "BRPC 13명, CAN-2409 병합 7명 vs 표준치료 6명.",
+        "regimen": "표준 유도항암 이후 종양내 CAN-2409 주입(EUS 또는 CT 유도) + valacyclovir, 화학방사선 및 수술 가능 시 절제 vs 표준 화학방사선·수술.",
+        "results": "추정 중앙 OS 31.4 vs 12.5개월, 24개월 생존율 71.4% vs 16.7%; 절제 3/7 vs 3/6. 시험 설계상 formal OS 비교 없음; HR 및 95% CI 제시되지 않아 작성하지 않음. 면역미세환경에서 림프구 응집·전신 면역 활성 신호 보고.",
+        "limitations": "13명의 극소표본, 계획 54명 미달 및 등록 중단, 공개표지·불균형·후속치료 교란 가능성. 생존 차이는 기술적 관찰이지 통계적 유효성 확증 아님.",
+        "clinical_implications": "국소 바이러스 면역유도 접근법의 개념증명 단계. 인상적인 기술적 OS 차이만으로 실무에 도입해서는 안 되며 충분한 표본의 전향 시험 필요.",
+        "research_idea": "가설: CAN-2409 종양내 주입 전후 tertiary lymphoid structure와 TCR 다양성 변화가 BRPC 전신 재발위험과 연관된다. 설계: 다기관 무작위 제2b/3상과 내장 종양·혈액 표지자 연구. 대상: 유도항암 완료 BRPC. 1차 endpoint: EFS 또는 OS; 2차: ctDNA clearance·면역세포 침윤·AE·절제율. 차별점: 국소 면역활성의 전신 치료 연결 기전 검증. 한계: 반복 조직확보, 주입 시술 표준화, 후속항암 이질성.",
+        "evidence_scope": "2026-12-03 저널 온라인 원문 전문 확인, 2026-12-23 신규 공개 문헌 아님. 공식 학회 초록이 아닌 동료심사 학술지 논문."
+      },
+      "recommendation": {
+        "score": 74,
+        "tier": "추천",
+        "components": {
+          "clinical_importance": 23,
+          "evidence_level": 12,
+          "relevance": 20,
+          "originality": 15,
+          "journal_impact": 4
+        },
+        "reason": "중개 임상 개념의 독창성(15/15)은 높으나 n=13, 조기중단, formal OS 비교 부재로 근거 수준을 낮게 평가.",
+        "impact_factor": "미확인",
+        "impact_factor_source": "연도별 JCR 공식 정보 미확인",
+        "assessed_at": "2026-12-23",
+        "method": "임상 중요성 30·근거 수준 25·관련성 20·독창성 15·저널 영향력 10. 자체 평가."
+      }
     }
   ],
   "daily_runs": {
@@ -1212,6 +1307,47 @@
         }
       ],
       "publication_status": "한정 검증상 2026-12-20 온라인 발표 리뷰 1편 반영, 나머지 신규 공개/색인 논문은 불확실. 기존 누적 추천 17편, 주간 리뷰, UI 및 전자잉크 모드 보존."
+    },
+    "pbweekly-2026-12-23": {
+      "date": "2026-12-23",
+      "status": "partial_verification",
+      "verified_new_count": null,
+      "reviewed_existing_count": 0,
+      "retrospective_curation_count": 2,
+      "scope": "2026-12-23 06:30 KST 기준 최근 48시간(12-21~23), 지난 7일(12-16~23) 췌담도 전 분야 웹·PubMed 후보 탐색. 기존 자동수집 1,339편 및 선별 리뷰 18편에 대해 추가 후보 PMID/DOI/정규화 제목 대조. PubMed EDAT 전수 조회와 공식 학회 초록 전체 확인은 미완료.",
+      "note": "현재 검색에서 최근 48시간 온라인 최초 공개 또는 신규 색인을 확정한 독립 논문은 확인되지 않았으나, 신규가 0건이라는 뜻이 아님. 확인 가능한 중요 기존 누락 문헌 두 편(2026-11-02, 2026-12-03 공개)을 날짜를 명시하여 후향 보강. 12월 20일 JCO 인쇄판 발행일은 48시간 신규로 취급하지 않음. 전문 검토는 CAN-2409만 저널 공개 본문에 한하며 JCO 논문은 PubMed 초록 기반.",
+      "deduplication": "기존 data/articles.json 전체 1,339편 및 선별 리뷰 18편에 대해 신규 추가 2편의 PMID/DOI/정규화 제목 불일치 검사. 기존 원본 전체 자체 중복 전수 정제는 하지 않음.",
+      "categories_checked": [
+        "pancreatic",
+        "biliary",
+        "pancreatitis",
+        "cyst",
+        "stone",
+        "biliary_disease",
+        "ercp",
+        "eus",
+        "surgery",
+        "diagnostics",
+        "translational",
+        "pharma",
+        "guidelines"
+      ],
+      "papers_added": [],
+      "retrospective_papers_added": [
+        {
+          "pmid": "42970668",
+          "doi": "10.1200/JCO-26-01393",
+          "article_date": "2026-11-02",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/42970668/"
+        },
+        {
+          "doi": "10.1200/OA-26-00028",
+          "article_date": "2026-12-03",
+          "source": "https://ascopubs.org/doi/full/10.1200/OA-26-00028"
+        }
+      ],
+      "publication_status": "2026-12-23 실행: 신규 공개·색인 전수 판정 불가. 기존 누락 주요 연구 2편 후향적 추천 추가. 기존 4개 탭, 전자잉크, 자동 수집, 데이터 보존.",
+      "if_source": "공식 JCR 연도 및 원출처 미확인: IF 미확인"
     }
   },
   "weekly_reviews": [
