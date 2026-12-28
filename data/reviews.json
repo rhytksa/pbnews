@@ -1393,6 +1393,59 @@
       ],
       "publication_status": "신규 발견 0편으로 확정 불가(전수검색 아님). 이번 실행의 신규 게시물은 12월 25일 주간 리뷰 1건으로, 기존 문헌 5편을 후향적으로 선별. 전문/초록/원문 출처를 구분하고 확인되지 않은 추정치는 생성하지 않음.",
       "if_source": "JCR 연도와 원자료 공식 검증 없음: 모든 인용 논문 IF 미확인"
+    },
+    "pbweekly-2026-12-29": {
+      "date": "2026-12-29",
+      "status": "partial_verification",
+      "verified_new_count": null,
+      "reviewed_existing_count": 0,
+      "retrospective_curation_count": 0,
+      "scope": "한국시간 2026-12-29 06:30 기준 최근 48시간(12월 27~29일) 및 최근 7일(12월 22~29일) 췌담도 전 분야 웹/PubMed 후보 탐색. 저장소 원본 1,598편, 선별 리뷰 20편 및 과거 실행 로그 확인. PubMed EDAT/E-utilities 기간별 전수 수집 및 공식 학회 초록/각 저널의 선공개 자료 전수 확인은 미완료.",
+      "note": "제한된 검색에서 최근 48시간 최초 온라인 공개 또는 새 PubMed 색인이 확인된 논문 수를 확정할 수 없음. 12월 28일 권호일인 문헌 중 실제 최초 온라인 공개일이 10월 21~24일인 사례 존재; 최근 신규 논문으로 분류하지 않음. 검증된 신규 논문이 0편이라고 단정할 수 없음. 원문 전문 및 학회 초록 전수 검토는 미완료. 확인되지 않은 수치, CI, JCR IF는 기록하지 않음.",
+      "deduplication": "확인한 후보의 PMID/DOI/정규화 제목을 원본 1,598편과 선별 20편에 대조. 전체 신규 후보 전수 수집이 불가하여 전체 중복제거 완료로 주장하지 않음. 이번 실행에서 신규 논문 레코드·중복 추천은 추가하지 않음.",
+      "categories_checked": [
+        "pancreatic",
+        "biliary",
+        "pancreatitis",
+        "cyst",
+        "stone",
+        "biliary_disease",
+        "ercp",
+        "eus",
+        "surgery",
+        "diagnostics",
+        "translational",
+        "pharma",
+        "guidelines"
+      ],
+      "if_source": "검증 가능한 JCR 해당 연도 원출처 미확인: IF 미확인",
+      "papers_added": [],
+      "candidate_exclusions": [
+        {
+          "pmid": "42901431",
+          "doi": "10.1016/j.canlet.2026.218902",
+          "issue_date": "2026-12-28",
+          "online_date": "2026-10-21",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/42901431/",
+          "reason": "권호일만 12월 28일로 최근 48시간 온라인 신규 출판으로 오인할 수 있음."
+        },
+        {
+          "pmid": "42926036",
+          "doi": "10.1016/j.canlet.2026.218914",
+          "issue_date": "2026-12-28",
+          "online_date": "2026-10-24",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/42926036/",
+          "reason": "기존 10월 24일 온라인 선공개 문헌; 12월 권호일은 실제 신규 공개일이 아님."
+        },
+        {
+          "pmid": "43191835",
+          "doi": "10.1002/cbic.70640",
+          "issue_date": "2026-12-28",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/43191835/",
+          "reason": "기존 자동수집 원본에 수록되어 중복 추가 제외."
+        }
+      ],
+      "publication_status": "부분 검색 기록만 보존. 최신 논문·추천 논문·주간 리뷰·연구 아이디어 탭과 전자잉크 모드, 기존 데이터 및 주간 자동 수집 유지. GitHub Pages 실제 게시 검증 별도 필요."
     }
   },
   "weekly_reviews": [
