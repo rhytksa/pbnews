@@ -1,0 +1,22 @@
+{
+  "articles": [],
+  "weekly_reviews": [],
+  "metadata": {
+    "run_id": "pbweekly-2026-12-30",
+    "publication_date": "2026-12-30",
+    "surveillance": {
+      "time_zone": "Asia/Seoul",
+      "window_recent_48h": "2026-12-28 through 2026-12-30",
+      "window_backfill_7d": "2026-12-23 through 2026-12-30",
+      "status": "partial_verification",
+      "reason": "The lightweight index data/daily/index.json was empty; only limited public-web retrieval was available. An exhaustive PubMed date-filtered E-utilities search and full legacy DOI/PMID/title de-duplication could not be verified. No unverified papers are claimed as new.",
+      "sources_checked": [
+        "PubMed landing pages",
+        "journal publisher abstracts",
+        "selected literature alerts"
+      ],
+      "deduplication": "Daily index empty; full legacy articles.json/reviews.json intentionally not read; cannot verify all-time duplicates.",
+      "note_ko": "신규 논문 없음으로 확정한 것이 아니라, 지정 기간 전체 문헌 검색 및 누적 중복 검증을 완료하지 못해 검증된 신규 수록 논문이 없습니다. 기존 자료 및 화면 수정 없이 탐색 제한만 기록합니다."
+    }
+  }
+}
