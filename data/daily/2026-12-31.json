@@ -1,0 +1,75 @@
+{
+  "articles": [
+    {
+      "id": "title:placebo-and-sham-response-rates-in-chronic-pancreatitis-pain-trials-2026-12-30",
+      "pmid": null,
+      "doi": null,
+      "title": "PLACEBO AND SHAM RESPONSE RATES IN CHRONIC PANCREATITIS PAIN TRIALS: A SYSTEMATIC REVIEW AND META-ANALYSIS",
+      "journal": "Clinical Gastroenterology and Hepatology",
+      "publication_date": "2026-12-30",
+      "category": "pancreatitis",
+      "categories": [
+        "pancreatitis",
+        "therapeutics",
+        "clinical_trials"
+      ],
+      "importance": 3,
+      "priority": 6,
+      "publication_types": [
+        "Systematic Review",
+        "Meta-Analysis",
+        "Journal Pre-Proof"
+      ],
+      "pubmed_url": null,
+      "doi_url": null,
+      "source_url": "https://www.cghjournal.org/inpress?code=yjcgh-site&page=2&rss=yes",
+      "first_seen": "2026-12-31",
+      "review": {
+        "status": "ai_reviewed",
+        "design": "만성췌장염 통증 중재시험의 위약 및 sham 대조군 반응을 종합한 체계적 문헌고찰과 메타분석. 학술지 공식 온라인 선공개 목록으로 논문 제목·유형·공개일 확인.",
+        "population": "기존 만성췌장염 통증 임상시험 참가자; 포함 시험 수와 총 대상자 수는 해당 논문의 초록/전문 미확인으로 미보고.",
+        "regimen": "약물 위약 및 시술 sham 비교군에서의 통증 반응률 분석.",
+        "results": "메타분석의 통합 반응률, 효과크기, 95% CI는 원 논문 초록·전문을 직접 확인하지 못해 기재하지 않음.",
+        "limitations": "출판사 신규논문 목록만 확인. DOI·PMID·정량 결과 미확인; 연구별 비교군 구성 및 이질성·편향위험 검증 전. 제목 기준으로 기존 전체 누적자료와 중복 여부 검증 불가.",
+        "clinical_implications": "만성췌장염 통증 치료 RCT의 효과 추정과 위약·sham 대조군 설정에 참고할 수 있으나, 통합 추정치 검증 전에는 임상 치료효과를 주장할 수 없음.",
+        "research_idea": "가설: 통증 강도, 추적기간 및 중재 유형이 placebo/sham 반응에 영향을 준다. 설계: 만성췌장염 통증 RCT의 개별 연구자료 메타회귀. 대상: 약물 placebo 및 내시경/시술 sham 대조군. 일차 endpoint: 연구별 임상적으로 유의한 통증반응률, 이차 endpoint: 진통제 사용량·환자보고 삶의 질. 차별점: 중재별 sham의 맹검 성공도와 반응 크기 비교. 한계: 이질적인 통증 정의, 소규모 시험 및 보고편향.",
+        "evidence_scope": "2026-12-30 학술지 공식 온라인 선공개 목록 확인. 원문·초록·학회 발표 미검토; 정량 결과 미확인. 완전 검증 전 잠정 수록."
+      },
+      "recommendation": {
+        "score": 71,
+        "tier": "추천",
+        "components": {
+          "clinical_importance": 19,
+          "evidence_level": 18,
+          "relevance": 17,
+          "originality": 10,
+          "journal_impact": 7
+        },
+        "reason": "만성췌장염 통증시험 설계에 유용한 메타분석이지만 정량 결과 및 편향위험을 직접 검증하지 못해 필독 등급은 유보.",
+        "impact_factor": "미확인",
+        "impact_factor_source": "JCR 연도와 원출처 미확인",
+        "assessed_at": "2026-12-31",
+        "method": "임상 중요성 30·근거 수준 25·관련성 20·독창성 15·저널 영향력 10; 편집자 자체평가."
+      }
+    }
+  ],
+  "weekly_reviews": [],
+  "metadata": {
+    "run_id": "pbweekly-2026-12-31",
+    "publication_date": "2026-12-31",
+    "surveillance": {
+      "time_zone": "Asia/Seoul",
+      "window_recent_48h": "2026-12-29 through 2026-12-31",
+      "window_backfill_7d": "2026-12-24 through 2026-12-31",
+      "status": "partial_verification",
+      "sources_checked": [
+        "Clinical Gastroenterology and Hepatology official articles-in-press listing",
+        "Gastroenterology official early publication listing",
+        "PubMed web search snippets",
+        "selected journal publisher abstracts"
+      ],
+      "deduplication": "Lightweight daily index lists only 2026-12-30.json, whose articles and weekly_reviews are empty; older legacy content intentionally not loaded. Full historic DOI/PMID/title de-duplication cannot be verified. Candidate has title-confirmed publication but DOI/PMID are unavailable.",
+      "note_ko": "최근 48시간 전 분야 완전 검색 및 최근 7일 누락 문헌의 포괄적 검증 미완료. 2026-12-30 온라인 게재 1편을 서지정보 기반 잠정 등록하되 미확인 통계는 만들지 않음. 전체 누적 중복 검증 불가. 2026-12-27 공개된 Foxp1-CXCR4 중개연구는 확인됐지만 이번 신규 48시간 창 밖이며 누적 중복 검증 불가로 자동 등재하지 않음."
+    }
+  }
+}
