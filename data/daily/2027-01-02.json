@@ -1,0 +1,83 @@
+{
+  "articles": [],
+  "weekly_reviews": [
+    {
+      "id": "week:2027-01-02",
+      "week_start": "2026-12-27",
+      "week_end": "2027-01-02",
+      "title": "2027년 1월 첫째 주 췌담도 주간 근거 리뷰",
+      "status": "partial_verification",
+      "evidence_scope": "2027-01-02 06:30 KST 기준 최근 48시간(2026-12-31~2027-01-02) 및 최근 7일(2026-12-26~2027-01-02) 췌담도 전 분야를 대상으로 PubMed 검색 결과와 주요 학술지 공개 페이지를 확인. 공식 학회 초록 전수 검색 및 PubMed E-utilities 기간별 전수 수집은 수행하지 못함.",
+      "categories": [
+        "pancreatic",
+        "biliary",
+        "pancreatitis",
+        "cyst",
+        "stone",
+        "biliary_disease",
+        "ercp",
+        "eus",
+        "surgery",
+        "diagnostics",
+        "translational",
+        "pharma",
+        "guidelines"
+      ],
+      "top_papers": [
+        {
+          "pmid": "",
+          "doi": "",
+          "title": "PLACEBO AND SHAM RESPONSE RATES IN CHRONIC PANCREATITIS PAIN TRIALS: A SYSTEMATIC REVIEW AND META-ANALYSIS",
+          "journal": "Clinical Gastroenterology and Hepatology",
+          "publication_date": "2026-12-30 (학술지 공식 온라인 선공개 목록)",
+          "reason": "만성췌장염 통증 중재시험의 위약·sham 반응을 종합하는 체계적 문헌고찰·메타분석으로, 후속 통증 RCT의 대조군 설계와 효과크기 해석에 중요. 현재 확인 가능한 출처는 출판사 선공개 목록이며 DOI/PMID, 포함 연구 수, 대상자 수, 통합 반응률, 효과크기 및 95% CI는 확인되지 않아 수치를 기재하지 않음. 기존 2026-12-31 일일 자료에 이미 잠정 수록되어 중복 레코드 생성하지 않음.",
+          "url": "https://www.cghjournal.org/inpress?code=yjcgh-site&page=2&rss=yes",
+          "recommendation": {
+            "score": 71,
+            "tier": "추천",
+            "components": {
+              "clinical_importance": 19,
+              "evidence_level": 18,
+              "relevance": 17,
+              "originality": 10,
+              "journal_impact": 7
+            },
+            "reason": "만성췌장염 통증 임상시험 설계에 직접 관련된 메타분석이나 초록·전문 및 정량 결과를 확인하지 못해 필독 등급은 유보.",
+            "impact_factor": "미확인",
+            "impact_factor_source": "검증 가능한 JCR 연도 및 원출처 미확인",
+            "assessed_at": "2027-01-02",
+            "method": "임상 중요성 30·근거 수준 25·관련성 20·독창성 15·저널 영향력 10; 편집자 자체평가이며 검증된 정량 척도 아님."
+          }
+        }
+      ],
+      "trends": [
+        "췌장염·통증: 만성췌장염 통증시험에서 placebo/sham 반응률을 정량화하려는 메타분석이 확인되었으나 통합 결과 미확인. 원문 검토 전 임상효과 추정에 사용하지 말 것.",
+        "담도암: 2027년 1월호로 표시된 Hepatology 문헌 중 일부는 실제 온라인 선공개가 2025~2026년으로 확인되어 이번 주 신규 문헌에서 제외.",
+        "췌장암: 2027-01-01로 표시된 SEER 조기발병 췌장암 생존 분석은 외부 색인에서 2026-07-31 공개로 나타나 공개일 불일치가 해소되지 않아 신규 논문으로 등록하지 않음.",
+        "ERCP/EUS·담도 수술·결석·IPMN·가이드라인: 제한된 검색에서 최근 48시간 신규 최초 공개를 확정할 만한 서지 레코드를 검증하지 못함."
+      ],
+      "clinical_change": "이번 주 확인 문헌만으로 표준 진료 변경을 권고할 근거는 없음. 만성췌장염 통증 메타분석의 원문과 통합 추정치를 확인하기 전 치료 선택에 반영하지 말 것.",
+      "research_gaps": "가설: 만성췌장염 통증 RCT에서 중재 종류, 기저 통증 중증도, 추적기간 및 맹검 성공도가 placebo/sham 반응률을 설명한다. 설계: 체계적 문헌고찰 및 개별 연구자료 메타회귀. 대상: 약물·내시경·수술적 통증 중재 RCT의 대조군. 1차 endpoint: 사전 정의된 임상적으로 의미 있는 통증 반응률; 2차 endpoint: 진통제 사용량, 삶의 질, 맹검 성공도. 차별점: 약물 placebo와 시술 sham을 분리하고 환자수준 자료로 효과 수정인자를 분석. 한계: 통증 척도·반응 정의·추적기간 이질성, 소규모 시험, 보고편향 및 개별자료 확보 어려움.",
+      "review_basis": "최근 48시간 내 신규 온라인 공개로 검증된 논문은 확정하지 않음. 1월호 발행일만 최근인 논문은 최초 온라인 공개일과 구분. 최근 7일 내 확인한 2026-12-30 CGH 논문은 전일 일일 JSON에 이미 잠정 수록되어 주간 리뷰에서만 참조. 전문·초록·학회 발표 전수 검토가 아니며 모든 후보를 신규 0편으로 단정하지 않음.",
+      "created_at": "2027-01-02"
+    }
+  ],
+  "metadata": {
+    "run_id": "pbweekly-2027-01-02",
+    "publication_date": "2027-01-02",
+    "surveillance": {
+      "time_zone": "Asia/Seoul",
+      "window_recent_48h": "2026-12-31 through 2027-01-02",
+      "window_backfill_7d": "2026-12-26 through 2027-01-02",
+      "status": "partial_verification",
+      "sources_checked": [
+        "PubMed indexed records and search results",
+        "Clinical Gastroenterology and Hepatology official articles-in-press listing",
+        "Gastrointestinal Endoscopy current issue and publication history",
+        "selected publisher pages and bibliographic indexes"
+      ],
+      "deduplication": "data/daily/index.json 및 2026-12-30·2026-12-31 일일 파일만 확인. 2026-12-30 파일은 비어 있고 2026-12-31 파일에는 CGH 메타분석이 이미 수록됨. 사용자 지시에 따라 data/articles.json 및 reviews.json 전체를 대조하지 않았으므로 전체 누적 DOI/PMID/제목 중복 검증은 불가.",
+      "note_ko": "최근 48시간 내 신규 최초 온라인 공개 또는 신규 색인이 확인된 췌담도 논문은 이번 제한적 검색에서 확정하지 못함(신규 논문이 없다는 전수 확인은 아님). 2027년 1월호 발행일만으로 신규로 분류하지 않았으며, 일부 후보는 실제 온라인 공개일이 2025~2026년으로 확인되거나 상충하여 제외. 최근 7일 내 확인된 2026-12-30 CGH 메타분석은 2026-12-31 일일 자료에 이미 등록되어 중복 추가하지 않음. 전체 레거시 자료와의 중복 검증 및 공식 학회 발표 전수 확인은 미완료."
+    }
+  }
+}
